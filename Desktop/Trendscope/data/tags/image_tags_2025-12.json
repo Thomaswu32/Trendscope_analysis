@@ -1,0 +1,2424 @@
+{
+  "month": "2025-12",
+  "processed_count": 126,
+  "valid_count": 89,
+  "last_updated": "2025-12-21T18:14:13.636138",
+  "is_complete": true,
+  "images": [
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_020.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_020.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:29.368426"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_034.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_034.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:33.352462"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_008.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_008.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "vest",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:37.455341"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_009.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_009.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:41.582435"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_035.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_035.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:45.796505"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_021.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_021.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:50.020044"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_037.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_037.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:54.060530"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_023.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_023.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:06:58.237380"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_022.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_022.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "pink",
+      "colors": [
+        "white",
+        "pink"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:02.406034"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_036.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_036.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:06.461108"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_032.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_032.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:10.653197"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_026.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_026.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:14.696182"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_027.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_027.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:18.823454"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_033.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_033.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:22.950909"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_019.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_019.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:26.994672"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_025.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_025.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "pink",
+      "colors": [
+        "pink",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:31.116884"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_031.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_031.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:07:35.126599"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_030.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_030.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "beige",
+      "colors": [
+        "brown",
+        "metallic",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "shorts",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:35.225411"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_024.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_024.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:39.368677"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_018.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_018.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:07:43.535786"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_123.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_123.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:43.614404"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_080.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_080.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": true,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:47.753009"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_094.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_094.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "snow_pants",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:52.947863"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_043.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_043.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "burgundy",
+      "colors": [
+        "burgundy",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "jacket",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:07:56.992373"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_057.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_057.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "white",
+      "colors": [
+        "grey",
+        "white",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "swim_top",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:01.220068"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_056.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_056.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "vest",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:05.564630"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_042.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_042.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:09.627905"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_095.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_095.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:08:13.834086"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_081.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_081.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:08:13.951246"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_122.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_122.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "white"
+      ],
+      "is_multicolor": false,
+      "main_category": "coat",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:14.058411"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_120.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_120.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "coral",
+      "colors": [
+        "coral",
+        "burgundy"
+      ],
+      "is_multicolor": false,
+      "main_category": "jumpsuit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:18.201444"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_108.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_108.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:22.284461"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_097.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_097.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "tank_top",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:26.418068"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_083.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_083.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": true,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:30.567633"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_054.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_054.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:34.873312"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_040.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_040.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:08:38.940074"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_068.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_068.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "ivory"
+      ],
+      "is_multicolor": true,
+      "main_category": "t_shirt",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:39.051043"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_041.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_041.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:43.058794"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_055.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_055.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:08:47.391000"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_082.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_082.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:47.522554"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_096.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_096.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "shorts",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:51.890888"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_109.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_109.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:08:56.186708"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_121.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_121.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:08:56.341545"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_119.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_119.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:00.516936"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_125.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_125.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "brown",
+        "black",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:04.676054"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_092.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_092.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:08.968010"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": true,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:13.168091"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_079.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_079.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:17.239532"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_051.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_051.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": true,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:21.425791"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_045.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_045.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:25.887364"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_044.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_044.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "multi_female_subjects",
+      "created_at": "2025-12-21T18:09:30.036728"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_050.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_050.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:30.514981"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_078.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_078.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:34.818869"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_087.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_087.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:38.941670"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_093.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_093.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:43.099671"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_130.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_130.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:09:47.204586"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_124.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_124.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:47.368852"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_118.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_118.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "ivory",
+      "colors": [
+        "metallic",
+        "grey",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:51.746938"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_126.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_126.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "coat",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:55.966466"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:09:59.971635"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_091.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_091.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "brown",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": true,
+      "main_category": "jacket",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:04.223997"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_046.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_046.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "coat",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:08.312622"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_052.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_052.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:10:12.422669"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_053.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_053.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:12.513915"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_047.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_047.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": true,
+      "main_category": "snow_pants",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:16.684931"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_090.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_090.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:20.771955"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_084.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_084.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black"
+      ],
+      "is_multicolor": true,
+      "main_category": "sweater",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:25.010898"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_127.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_127.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "white",
+      "colors": [
+        "grey",
+        "white",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:29.180852"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_116.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_116.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:33.192288"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_102.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_102.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "dress_midi",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:37.207336"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_089.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_089.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:41.134061"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_062.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_062.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:45.225826"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_076.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_076.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:49.406028"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_077.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_077.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "coat",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:53.468679"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_063.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_063.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:10:57.659508"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_088.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_088.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:01.754320"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_103.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_103.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:11:06.020972"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_117.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_117.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "snow_pants",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:06.133985"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_101.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_101.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": true,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:10.181569"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_115.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_115.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:14.191033"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_129.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_129.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:18.355082"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_075.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_075.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:22.479479"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_061.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_061.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "snow_pants",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:26.465284"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_049.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_049.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "ivory",
+      "colors": [
+        "metallic",
+        "grey",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:30.732687"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_048.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_048.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:34.709474"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_060.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_060.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "white",
+        "metallic"
+      ],
+      "is_multicolor": true,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:38.793196"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_074.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_074.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "tights",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:42.859012"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_128.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_128.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:47.245418"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_114.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_114.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "ivory"
+      ],
+      "is_multicolor": true,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:51.492911"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_100.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_100.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:55.487954"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_104.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_104.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "coat",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:11:59.566095"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_058.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_058.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:04.074588"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_070.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_070.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "beige",
+      "colors": [
+        "grey",
+        "black",
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:08.281675"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_064.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_064.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:12.565935"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_065.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_065.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "multi_female_subjects",
+      "created_at": "2025-12-21T18:12:16.865429"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_071.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_071.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:17.229173"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_059.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_059.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "ivory",
+      "colors": [
+        "metallic",
+        "grey",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "bra",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:21.533356"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_111.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_111.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:26.022697"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_105.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_105.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:30.096556"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_113.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_113.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "white",
+      "colors": [
+        "grey",
+        "white",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:34.337703"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_107.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_107.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "jumpsuit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:38.406543"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "white"
+      ],
+      "is_multicolor": false,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:42.363676"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_067.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_067.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "white"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:46.525235"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_073.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_073.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": true,
+      "main_category": "bodysuit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:50.676853"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_072.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_072.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "beige",
+      "colors": [
+        "beige"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:55.067092"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_066.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_066.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": true,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:12:59.153893"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_099.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_099.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:03.170354"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_106.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_106.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "beige"
+      ],
+      "is_multicolor": true,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:07.270301"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_112.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_112.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "brown",
+      "colors": [
+        "brown",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "coat",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:11.296857"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_001.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_001.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "cardigan",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:15.450000"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_015.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_015.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "jacket",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:19.530555"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_029.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_029.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "ivory"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:23.537070"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_028.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_028.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "bra",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:27.618590"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_014.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_014.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:31.741974"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_016.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_016.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey"
+      ],
+      "is_multicolor": false,
+      "main_category": "shorts",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:35.801657"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_002.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_002.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:13:39.894497"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_003.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_003.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "jacket",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:40.018852"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_017.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_017.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey",
+        "white"
+      ],
+      "is_multicolor": true,
+      "main_category": "pants_trousers",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:44.012764"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_007.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_007.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "jeans",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:48.437380"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_012.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_012.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:13:52.611993"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_038.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_038.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "black",
+        "grey"
+      ],
+      "is_multicolor": true,
+      "main_category": "blazer",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:52.740116"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_004.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_004.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "set_suit",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:13:56.782293"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_010.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_010.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "other_color",
+      "colors": [
+        "other_color"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "failed",
+      "discard_flag": true,
+      "discard_reason": "no_person_detected",
+      "created_at": "2025-12-21T18:14:01.212356"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_011.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_011.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "black",
+      "colors": [
+        "grey",
+        "black"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:14:01.309444"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_005.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_005.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "metallic",
+      "colors": [
+        "grey",
+        "ivory",
+        "metallic"
+      ],
+      "is_multicolor": false,
+      "main_category": "pants_trousers",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:14:05.381904"
+    },
+    {
+      "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_039.jpg",
+      "image_path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_039.jpg",
+      "month": "2025-12",
+      "src_year": 2025,
+      "src_month": 12,
+      "primary_color": "grey",
+      "colors": [
+        "grey",
+        "white"
+      ],
+      "is_multicolor": false,
+      "main_category": "other_apparel",
+      "styles": [],
+      "segmentation_quality": "ok",
+      "discard_flag": false,
+      "discard_reason": null,
+      "created_at": "2025-12-21T18:14:09.447818"
+    }
+  ]
+}

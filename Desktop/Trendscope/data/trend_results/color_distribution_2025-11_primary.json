@@ -1,0 +1,45 @@
+{
+  "year": 2025,
+  "month": 11,
+  "mode": "primary",
+  "include_other": false,
+  "total_samples": 44,
+  "colors": [
+    {
+      "color": "grey",
+      "count": 18,
+      "share": 0.4090909090909091
+    },
+    {
+      "color": "black",
+      "count": 14,
+      "share": 0.3181818181818182
+    },
+    {
+      "color": "brown",
+      "count": 6,
+      "share": 0.13636363636363635
+    },
+    {
+      "color": "metallic",
+      "count": 2,
+      "share": 0.045454545454545456
+    },
+    {
+      "color": "white",
+      "count": 2,
+      "share": 0.045454545454545456
+    },
+    {
+      "color": "coral",
+      "count": 1,
+      "share": 0.022727272727272728
+    },
+    {
+      "color": "ivory",
+      "count": 1,
+      "share": 0.022727272727272728
+    }
+  ],
+  "generated_at": "2025-12-21T20:05:08.776555"
+}

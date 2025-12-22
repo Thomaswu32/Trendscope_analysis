@@ -741,6 +741,7 @@ def main():
                             except Exception:
                                 print("无法读取当前URL（可能未完全加载或受限）")
                         except Exception as e:
+                            
                             print(f"打开 {src} 时出错: {e}")
                     else:
                         print(f"跳过打开页面（selenium 未可用或驱动未初始化）")
