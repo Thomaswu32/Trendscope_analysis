@@ -16,37 +16,79 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_108.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_108.jpg",
-          "styles": []
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_083.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_083.jpg",
-          "styles": []
+          "styles": [
+            "square_neck",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_082.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_082.jpg",
-          "styles": []
+          "styles": [
+            "square_neck",
+            "v_neck",
+            "tight_sleeves",
+            "halter",
+            "long_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_124.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_124.jpg",
-          "styles": []
+          "styles": [
+            "three_quarter_sleeves",
+            "regular_fit",
+            "square_neck",
+            "tight_sleeves",
+            "short_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_116.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_116.jpg",
-          "styles": []
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "long_sleeves",
+            "v_neck",
+            "bell_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_115.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_115.jpg",
-          "styles": []
+          "styles": [
+            "square_neck",
+            "turtleneck",
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_129.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_129.jpg",
-          "styles": []
+          "styles": [
+            "tight_sleeves",
+            "square_neck",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves"
+          ]
         }
       ]
     },
@@ -60,32 +102,115 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_121.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_121.jpg",
-          "styles": []
+          "styles": [
+            "three_quarter_sleeves",
+            "regular_fit",
+            "oversized",
+            "square_neck",
+            "short_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_093.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_093.jpg",
-          "styles": []
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "crew_neck",
+            "tight_sleeves",
+            "oversized"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_088.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_088.jpg",
-          "styles": []
+          "styles": [
+            "straight",
+            "a_line",
+            "turtleneck",
+            "crew_neck",
+            "tight_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_101.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_101.jpg",
-          "styles": []
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "long_sleeves",
+            "crew_neck"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_128.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_128.jpg",
-          "styles": []
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "a_line",
+            "oversized",
+            "straight"
+          ]
         }
       ]
     },
     {
       "rank": 3,
+      "primary_color": "black",
+      "main_category": "blazer",
+      "count": 4,
+      "share": 0.09090909090909091,
+      "sample_images": [
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_125.jpg",
+          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_125.jpg",
+          "styles": [
+            "long_sleeves",
+            "turtleneck",
+            "bell_sleeves",
+            "a_line",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
+          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
+          "styles": [
+            "tight_sleeves",
+            "square_neck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
+          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
+          "styles": [
+            "bell_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
+          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "tight_sleeves",
+            "short_sleeves",
+            "long_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "primary_color": "brown",
       "main_category": "coat",
       "count": 3,
@@ -94,41 +219,35 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_122.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_122.jpg",
-          "styles": []
+          "styles": [
+            "bell_sleeves",
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "square_neck"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_126.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_126.jpg",
-          "styles": []
+          "styles": [
+            "turtleneck",
+            "square_neck",
+            "tight_sleeves",
+            "bell_sleeves",
+            "long_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_112.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_112.jpg",
-          "styles": []
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "primary_color": "black",
-      "main_category": "blazer",
-      "count": 3,
-      "share": 0.06818181818181818,
-      "sample_images": [
-        {
-          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
-          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
-          "styles": []
-        },
-        {
-          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
-          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
-          "styles": []
-        },
-        {
-          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
-          "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
-          "styles": []
+          "styles": [
+            "oversized",
+            "bell_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
         }
       ]
     },
@@ -142,12 +261,24 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_094.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_094.jpg",
-          "styles": []
+          "styles": [
+            "a_line",
+            "straight",
+            "regular_fit",
+            "tight_sleeves",
+            "square_neck"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_117.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_117.jpg",
-          "styles": []
+          "styles": [
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit",
+            "turtleneck",
+            "a_line"
+          ]
         }
       ]
     },
@@ -161,12 +292,24 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_119.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_119.jpg",
-          "styles": []
+          "styles": [
+            "regular_fit",
+            "straight",
+            "tight_sleeves",
+            "slim_fit",
+            "a_line"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_089.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_089.jpg",
-          "styles": []
+          "styles": [
+            "regular_fit",
+            "straight",
+            "tight_sleeves",
+            "oversized",
+            "slim_fit"
+          ]
         }
       ]
     },
@@ -180,12 +323,24 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_087.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_087.jpg",
-          "styles": []
+          "styles": [
+            "three_quarter_sleeves",
+            "turtleneck",
+            "long_sleeves",
+            "tight_sleeves",
+            "bell_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_105.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_105.jpg",
-          "styles": []
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "straight"
+          ]
         }
       ]
     },
@@ -199,12 +354,24 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_127.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_127.jpg",
-          "styles": []
+          "styles": [
+            "three_quarter_sleeves",
+            "square_neck",
+            "tight_sleeves",
+            "regular_fit",
+            "long_sleeves"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_113.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_113.jpg",
-          "styles": []
+          "styles": [
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "slim_fit",
+            "regular_fit"
+          ]
         }
       ]
     },
@@ -218,12 +385,24 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_114.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_114.jpg",
-          "styles": []
+          "styles": [
+            "square_neck",
+            "bell_sleeves",
+            "tight_sleeves",
+            "v_neck",
+            "a_line"
+          ]
         },
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_100.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_100.jpg",
-          "styles": []
+          "styles": [
+            "turtleneck",
+            "puff_sleeves",
+            "tight_sleeves",
+            "bell_sleeves",
+            "three_quarter_sleeves"
+          ]
         }
       ]
     },
@@ -237,10 +416,16 @@
         {
           "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_123.jpg",
           "path": "/Users/wuchenghao/Desktop/Trendscope/data/clean/2025-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_123.jpg",
-          "styles": []
+          "styles": [
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "bell_sleeves",
+            "long_sleeves"
+          ]
         }
       ]
     }
   ],
-  "generated_at": "2025-12-21T20:05:08.773659"
+  "generated_at": "2025-12-23T15:17:55.680495"
 }

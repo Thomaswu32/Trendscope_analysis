@@ -2,7 +2,7 @@
   "month": "2025-12",
   "processed_count": 126,
   "valid_count": 89,
-  "last_updated": "2025-12-21T18:14:13.636138",
+  "last_updated": "2025-12-23T15:17:55.674289",
   "is_complete": true,
   "images": [
     {
@@ -13,16 +13,22 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "metallic"
+        "metallic",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "straight",
+        "short_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:29.368426"
+      "created_at": "2025-12-23T15:10:02.078066"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_034.jpg",
@@ -32,17 +38,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "slim_fit",
+        "regular_fit",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:33.352462"
+      "created_at": "2025-12-23T15:10:06.115622"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_008.jpg",
@@ -53,16 +65,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "vest",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "short_sleeves",
+        "tight_sleeves",
+        "slim_fit",
+        "regular_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:37.455341"
+      "created_at": "2025-12-23T15:10:10.418820"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_009.jpg",
@@ -72,17 +90,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "crew_neck",
+        "v_neck",
+        "three_quarter_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:41.582435"
+      "created_at": "2025-12-23T15:10:14.818185"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_035.jpg",
@@ -92,17 +116,23 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "square_neck",
+        "puff_sleeves",
+        "off_shoulder",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:45.796505"
+      "created_at": "2025-12-23T15:10:18.842787"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_021.jpg",
@@ -112,16 +142,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "slim_fit",
+        "bodycon",
+        "a_line",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:50.020044"
+      "created_at": "2025-12-23T15:10:22.967821"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_037.jpg",
@@ -132,16 +168,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "long_sleeves",
+        "tight_sleeves",
+        "turtleneck",
+        "puff_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:54.060530"
+      "created_at": "2025-12-23T15:10:27.084052"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_023.jpg",
@@ -152,16 +194,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "oversized",
+        "three_quarter_sleeves",
+        "regular_fit",
+        "slim_fit",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:06:58.237380"
+      "created_at": "2025-12-23T15:10:31.257747"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_022.jpg",
@@ -171,16 +219,22 @@
       "src_month": 12,
       "primary_color": "pink",
       "colors": [
-        "white",
-        "pink"
+        "pink",
+        "white"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "regular_fit",
+        "square_neck",
+        "slim_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:02.406034"
+      "created_at": "2025-12-23T15:10:35.363376"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_036.jpg",
@@ -190,17 +244,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "crew_neck",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:06.461108"
+      "created_at": "2025-12-23T15:10:39.428970"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_032.jpg",
@@ -210,17 +270,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "bell_sleeves",
+        "long_sleeves",
+        "tight_sleeves",
+        "oversized"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:10.653197"
+      "created_at": "2025-12-23T15:10:43.682113"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_026.jpg",
@@ -235,11 +301,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "square_neck",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:14.696182"
+      "created_at": "2025-12-23T15:10:47.747644"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_027.jpg",
@@ -249,16 +321,23 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "black",
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "oversized",
+        "long_sleeves",
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:18.823454"
+      "created_at": "2025-12-23T15:10:51.970628"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_033.jpg",
@@ -268,16 +347,23 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "metallic"
+        "black",
+        "metallic",
+        "brown"
       ],
-      "is_multicolor": false,
+      "is_multicolor": true,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "long_sleeves",
+        "square_neck",
+        "slim_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:22.950909"
+      "created_at": "2025-12-23T15:10:56.471814"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_019.jpg",
@@ -288,16 +374,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "turtleneck",
+        "tight_sleeves",
+        "bell_sleeves",
+        "puff_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:26.994672"
+      "created_at": "2025-12-23T15:11:01.230130"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_025.jpg",
@@ -312,11 +404,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "bell_sleeves",
+        "long_sleeves",
+        "three_quarter_sleeves",
+        "puff_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:31.116884"
+      "created_at": "2025-12-23T15:11:06.643865"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_031.jpg",
@@ -334,7 +432,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:07:35.126599"
+      "created_at": "2025-12-23T15:11:11.064517"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_030.jpg",
@@ -350,11 +448,17 @@
       ],
       "is_multicolor": false,
       "main_category": "shorts",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "bell_sleeves",
+        "long_sleeves",
+        "square_neck",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:35.225411"
+      "created_at": "2025-12-23T15:11:11.170794"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_024.jpg",
@@ -364,17 +468,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "oversized",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:39.368677"
+      "created_at": "2025-12-23T15:11:15.384115"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_018.jpg",
@@ -392,7 +502,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:07:43.535786"
+      "created_at": "2025-12-23T15:11:19.604474"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_123.jpg",
@@ -406,11 +516,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "puff_sleeves",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "bell_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:43.614404"
+      "created_at": "2025-12-23T15:11:19.680780"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_080.jpg",
@@ -421,16 +537,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "turtleneck",
+        "bell_sleeves",
+        "three_quarter_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:47.753009"
+      "created_at": "2025-12-23T15:11:23.775191"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_094.jpg",
@@ -440,16 +562,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "snow_pants",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "straight",
+        "regular_fit",
+        "tight_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:52.947863"
+      "created_at": "2025-12-23T15:11:28.944215"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_043.jpg",
@@ -459,16 +587,22 @@
       "src_month": 12,
       "primary_color": "burgundy",
       "colors": [
-        "burgundy",
-        "metallic"
+        "metallic",
+        "burgundy"
       ],
       "is_multicolor": false,
       "main_category": "jacket",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "oversized",
+        "bell_sleeves",
+        "three_quarter_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:07:56.992373"
+      "created_at": "2025-12-23T15:11:33.199159"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_057.jpg",
@@ -478,17 +612,23 @@
       "src_month": 12,
       "primary_color": "white",
       "colors": [
-        "grey",
         "white",
-        "beige"
+        "beige",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "swim_top",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "bodycon",
+        "turtleneck",
+        "v_neck",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:01.220068"
+      "created_at": "2025-12-23T15:11:37.426975"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_056.jpg",
@@ -503,11 +643,17 @@
       ],
       "is_multicolor": false,
       "main_category": "vest",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "crew_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:05.564630"
+      "created_at": "2025-12-23T15:11:41.778391"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_042.jpg",
@@ -517,17 +663,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "long_sleeves",
+        "v_neck",
+        "bell_sleeves",
+        "slim_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:09.627905"
+      "created_at": "2025-12-23T15:11:45.798493"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_095.jpg",
@@ -545,7 +697,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:08:13.834086"
+      "created_at": "2025-12-23T15:11:49.946961"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_081.jpg",
@@ -563,7 +715,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:08:13.951246"
+      "created_at": "2025-12-23T15:11:50.055831"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_122.jpg",
@@ -573,16 +725,22 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "white"
+        "white",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "coat",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "puff_sleeves",
+        "three_quarter_sleeves",
+        "long_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:14.058411"
+      "created_at": "2025-12-23T15:11:50.166680"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_120.jpg",
@@ -592,16 +750,22 @@
       "src_month": 12,
       "primary_color": "coral",
       "colors": [
-        "coral",
-        "burgundy"
+        "burgundy",
+        "coral"
       ],
       "is_multicolor": false,
       "main_category": "jumpsuit",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "bodycon",
+        "a_line",
+        "turtleneck",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:18.201444"
+      "created_at": "2025-12-23T15:11:54.902869"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_108.jpg",
@@ -616,11 +780,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "puff_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:22.284461"
+      "created_at": "2025-12-23T15:11:59.108422"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_097.jpg",
@@ -630,16 +800,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "tank_top",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "sleeveless",
+        "halter",
+        "a_line",
+        "regular_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:26.418068"
+      "created_at": "2025-12-23T15:12:03.340864"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_083.jpg",
@@ -654,11 +830,17 @@
       ],
       "is_multicolor": true,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "bell_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:30.567633"
+      "created_at": "2025-12-23T15:12:07.404738"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_054.jpg",
@@ -666,18 +848,23 @@
       "month": "2025-12",
       "src_year": 2025,
       "src_month": 12,
-      "primary_color": "brown",
+      "primary_color": "grey",
       "colors": [
-        "brown",
         "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "bell_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:34.873312"
+      "created_at": "2025-12-23T15:12:11.585554"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_040.jpg",
@@ -695,7 +882,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:08:38.940074"
+      "created_at": "2025-12-23T15:12:16.481862"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_068.jpg",
@@ -710,11 +897,17 @@
       ],
       "is_multicolor": true,
       "main_category": "t_shirt",
-      "styles": [],
+      "styles": [
+        "crew_neck",
+        "a_line",
+        "sleeveless",
+        "long_sleeves",
+        "oversized"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:39.051043"
+      "created_at": "2025-12-23T15:12:16.604738"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_041.jpg",
@@ -724,17 +917,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "long_sleeves",
+        "bell_sleeves",
+        "a_line",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:43.058794"
+      "created_at": "2025-12-23T15:12:20.924062"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_055.jpg",
@@ -752,7 +951,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:08:47.391000"
+      "created_at": "2025-12-23T15:12:25.203727"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_082.jpg",
@@ -762,15 +961,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
+        "black",
         "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "v_neck",
+        "tight_sleeves",
+        "halter",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:47.522554"
+      "created_at": "2025-12-23T15:12:25.334087"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_096.jpg",
@@ -780,16 +986,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "shorts",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "turtleneck",
+        "straight",
+        "crew_neck",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:51.890888"
+      "created_at": "2025-12-23T15:12:29.388762"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_109.jpg",
@@ -807,7 +1019,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:08:56.186708"
+      "created_at": "2025-12-23T15:12:33.525453"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_121.jpg",
@@ -817,16 +1029,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "regular_fit",
+        "oversized",
+        "square_neck",
+        "short_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:08:56.341545"
+      "created_at": "2025-12-23T15:12:33.673618"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_119.jpg",
@@ -836,16 +1054,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "regular_fit",
+        "straight",
+        "tight_sleeves",
+        "slim_fit",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:00.516936"
+      "created_at": "2025-12-23T15:12:37.811237"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_125.jpg",
@@ -853,19 +1077,24 @@
       "month": "2025-12",
       "src_year": 2025,
       "src_month": 12,
-      "primary_color": "black",
+      "primary_color": "brown",
       "colors": [
-        "brown",
-        "black",
-        "grey"
+        "grey",
+        "brown"
       ],
-      "is_multicolor": false,
+      "is_multicolor": true,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "turtleneck",
+        "bell_sleeves",
+        "a_line",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:04.676054"
+      "created_at": "2025-12-23T15:12:41.886061"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_092.jpg",
@@ -875,16 +1104,22 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "tight_sleeves",
+        "square_neck",
+        "three_quarter_sleeves",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:08.968010"
+      "created_at": "2025-12-23T15:12:46.008854"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_086.jpg",
@@ -894,16 +1129,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "square_neck",
+        "long_sleeves",
+        "three_quarter_sleeves",
+        "bell_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:13.168091"
+      "created_at": "2025-12-23T15:12:50.141599"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_079.jpg",
@@ -917,11 +1158,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "slim_fit",
+        "tight_sleeves",
+        "regular_fit",
+        "v_neck",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:17.239532"
+      "created_at": "2025-12-23T15:12:54.109410"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_051.jpg",
@@ -931,16 +1178,22 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "regular_fit",
+        "slim_fit",
+        "long_sleeves",
+        "tight_sleeves",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:21.425791"
+      "created_at": "2025-12-23T15:12:58.200689"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_045.jpg",
@@ -950,16 +1203,22 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "metallic"
+        "metallic",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "slim_fit",
+        "regular_fit",
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:25.887364"
+      "created_at": "2025-12-23T15:13:02.695514"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_044.jpg",
@@ -977,7 +1236,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "multi_female_subjects",
-      "created_at": "2025-12-21T18:09:30.036728"
+      "created_at": "2025-12-23T15:13:06.804042"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_050.jpg",
@@ -991,11 +1250,17 @@
       ],
       "is_multicolor": false,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "puff_sleeves",
+        "three_quarter_sleeves",
+        "bell_sleeves",
+        "square_neck",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:30.514981"
+      "created_at": "2025-12-23T15:13:07.241518"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_078.jpg",
@@ -1005,16 +1270,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "slim_fit",
+        "tight_sleeves",
+        "long_sleeves",
+        "three_quarter_sleeves",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:34.818869"
+      "created_at": "2025-12-23T15:13:11.310354"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_087.jpg",
@@ -1024,17 +1295,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "turtleneck",
+        "long_sleeves",
+        "tight_sleeves",
+        "bell_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:38.941670"
+      "created_at": "2025-12-23T15:13:15.291821"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_093.jpg",
@@ -1045,16 +1322,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
-      "is_multicolor": false,
+      "is_multicolor": true,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "long_sleeves",
+        "crew_neck",
+        "tight_sleeves",
+        "oversized"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:43.099671"
+      "created_at": "2025-12-23T15:13:19.362036"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_130.jpg",
@@ -1072,7 +1355,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:09:47.204586"
+      "created_at": "2025-12-23T15:13:23.329626"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_124.jpg",
@@ -1082,16 +1365,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "regular_fit",
+        "square_neck",
+        "tight_sleeves",
+        "short_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:47.368852"
+      "created_at": "2025-12-23T15:13:23.446601"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_118.jpg",
@@ -1102,16 +1391,22 @@
       "primary_color": "ivory",
       "colors": [
         "metallic",
-        "grey",
-        "ivory"
+        "ivory",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "tight_sleeves",
+        "bell_sleeves",
+        "long_sleeves",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:51.746938"
+      "created_at": "2025-12-23T15:13:27.485179"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_126.jpg",
@@ -1121,16 +1416,22 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "beige"
+        "beige",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "coat",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "square_neck",
+        "tight_sleeves",
+        "bell_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:55.966466"
+      "created_at": "2025-12-23T15:13:31.560170"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_085.jpg",
@@ -1140,17 +1441,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
+        "grey",
         "ivory"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "turtleneck",
+        "three_quarter_sleeves",
+        "long_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:09:59.971635"
+      "created_at": "2025-12-23T15:13:35.559159"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_091.jpg",
@@ -1158,19 +1465,25 @@
       "month": "2025-12",
       "src_year": 2025,
       "src_month": 12,
-      "primary_color": "black",
+      "primary_color": "brown",
       "colors": [
-        "brown",
         "black",
-        "metallic"
+        "metallic",
+        "brown"
       ],
       "is_multicolor": true,
       "main_category": "jacket",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "halter",
+        "three_quarter_sleeves",
+        "square_neck",
+        "oversized"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:04.223997"
+      "created_at": "2025-12-23T15:13:39.676802"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_046.jpg",
@@ -1180,16 +1493,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "coat",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "long_sleeves",
+        "turtleneck",
+        "oversized",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:08.312622"
+      "created_at": "2025-12-23T15:13:43.679713"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_052.jpg",
@@ -1207,7 +1526,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:10:12.422669"
+      "created_at": "2025-12-23T15:13:47.833198"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_053.jpg",
@@ -1217,16 +1536,22 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "regular_fit",
+        "bell_sleeves",
+        "long_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:12.513915"
+      "created_at": "2025-12-23T15:13:47.931208"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_047.jpg",
@@ -1236,16 +1561,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "snow_pants",
-      "styles": [],
+      "styles": [
+        "slim_fit",
+        "regular_fit",
+        "tight_sleeves",
+        "a_line",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:16.684931"
+      "created_at": "2025-12-23T15:13:52.062839"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_090.jpg",
@@ -1255,16 +1586,22 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "metallic"
+        "metallic",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "bell_sleeves",
+        "three_quarter_sleeves",
+        "oversized",
+        "short_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:20.771955"
+      "created_at": "2025-12-23T15:13:56.135393"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_084.jpg",
@@ -1278,11 +1615,17 @@
       ],
       "is_multicolor": true,
       "main_category": "sweater",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "square_neck",
+        "bell_sleeves",
+        "puff_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:25.010898"
+      "created_at": "2025-12-23T15:14:00.902271"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_127.jpg",
@@ -1292,17 +1635,23 @@
       "src_month": 12,
       "primary_color": "white",
       "colors": [
-        "grey",
+        "metallic",
         "white",
-        "metallic"
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "square_neck",
+        "tight_sleeves",
+        "regular_fit",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:29.180852"
+      "created_at": "2025-12-23T15:14:05.275839"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_116.jpg",
@@ -1313,16 +1662,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "puff_sleeves",
+        "long_sleeves",
+        "v_neck",
+        "bell_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:33.192288"
+      "created_at": "2025-12-23T15:14:09.323744"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_102.jpg",
@@ -1338,11 +1693,17 @@
       ],
       "is_multicolor": false,
       "main_category": "dress_midi",
-      "styles": [],
+      "styles": [
+        "bodycon",
+        "v_neck",
+        "tight_sleeves",
+        "turtleneck",
+        "crew_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:37.207336"
+      "created_at": "2025-12-23T15:14:13.412262"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_089.jpg",
@@ -1352,16 +1713,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
-      "is_multicolor": false,
+      "is_multicolor": true,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "regular_fit",
+        "straight",
+        "tight_sleeves",
+        "oversized",
+        "slim_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:41.134061"
+      "created_at": "2025-12-23T15:14:17.381529"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_062.jpg",
@@ -1371,17 +1738,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "puff_sleeves",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:45.225826"
+      "created_at": "2025-12-23T15:14:21.540774"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_076.jpg",
@@ -1395,11 +1768,17 @@
       ],
       "is_multicolor": false,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "oversized",
+        "regular_fit",
+        "long_sleeves",
+        "tight_sleeves",
+        "short_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:49.406028"
+      "created_at": "2025-12-23T15:14:25.717360"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_077.jpg",
@@ -1414,11 +1793,17 @@
       ],
       "is_multicolor": false,
       "main_category": "coat",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "bell_sleeves",
+        "long_sleeves",
+        "three_quarter_sleeves",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:53.468679"
+      "created_at": "2025-12-23T15:14:29.778072"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_063.jpg",
@@ -1428,17 +1813,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
+        "grey",
         "beige"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "slim_fit",
+        "regular_fit",
+        "tight_sleeves",
+        "long_sleeves",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:10:57.659508"
+      "created_at": "2025-12-23T15:14:33.794596"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_088.jpg",
@@ -1449,16 +1840,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "straight",
+        "a_line",
+        "turtleneck",
+        "crew_neck",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:01.754320"
+      "created_at": "2025-12-23T15:14:38.267402"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_103.jpg",
@@ -1476,7 +1873,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:11:06.020972"
+      "created_at": "2025-12-23T15:14:43.050092"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_117.jpg",
@@ -1490,11 +1887,17 @@
       ],
       "is_multicolor": false,
       "main_category": "snow_pants",
-      "styles": [],
+      "styles": [
+        "regular_fit",
+        "tight_sleeves",
+        "slim_fit",
+        "turtleneck",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:06.133985"
+      "created_at": "2025-12-23T15:14:43.154087"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_101.jpg",
@@ -1505,16 +1908,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "oversized",
+        "three_quarter_sleeves",
+        "puff_sleeves",
+        "long_sleeves",
+        "crew_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:10.181569"
+      "created_at": "2025-12-23T15:14:47.500096"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_115.jpg",
@@ -1529,11 +1938,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "turtleneck",
+        "puff_sleeves",
+        "three_quarter_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:14.191033"
+      "created_at": "2025-12-23T15:14:51.695688"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_129.jpg",
@@ -1548,11 +1963,17 @@
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "square_neck",
+        "bell_sleeves",
+        "three_quarter_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:18.355082"
+      "created_at": "2025-12-23T15:14:56.151690"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_075.jpg",
@@ -1567,11 +1988,17 @@
       ],
       "is_multicolor": false,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "long_sleeves",
+        "tight_sleeves",
+        "square_neck",
+        "puff_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:22.479479"
+      "created_at": "2025-12-23T15:15:00.577333"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_061.jpg",
@@ -1581,16 +2008,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "snow_pants",
-      "styles": [],
+      "styles": [
+        "straight",
+        "a_line",
+        "oversized",
+        "slim_fit",
+        "regular_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:26.465284"
+      "created_at": "2025-12-23T15:15:04.962318"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_049.jpg",
@@ -1601,16 +2034,22 @@
       "primary_color": "ivory",
       "colors": [
         "metallic",
-        "grey",
-        "ivory"
+        "ivory",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "straight",
+        "a_line",
+        "short_sleeves",
+        "long_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:30.732687"
+      "created_at": "2025-12-23T15:15:09.178665"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_048.jpg",
@@ -1620,16 +2059,22 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "square_neck",
+        "slim_fit",
+        "long_sleeves",
+        "regular_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:34.709474"
+      "created_at": "2025-12-23T15:15:13.224313"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_060.jpg",
@@ -1639,17 +2084,23 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
         "white",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "puff_sleeves",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "v_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:38.793196"
+      "created_at": "2025-12-23T15:15:17.315882"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_074.jpg",
@@ -1664,11 +2115,17 @@
       ],
       "is_multicolor": false,
       "main_category": "tights",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "a_line",
+        "straight",
+        "turtleneck",
+        "bodycon"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:42.859012"
+      "created_at": "2025-12-23T15:15:21.455269"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_128.jpg",
@@ -1679,16 +2136,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "three_quarter_sleeves",
+        "a_line",
+        "oversized",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:47.245418"
+      "created_at": "2025-12-23T15:15:26.475653"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_114.jpg",
@@ -1704,11 +2167,17 @@
       ],
       "is_multicolor": true,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "bell_sleeves",
+        "tight_sleeves",
+        "v_neck",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:51.492911"
+      "created_at": "2025-12-23T15:15:30.709549"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_100.jpg",
@@ -1723,11 +2192,17 @@
       ],
       "is_multicolor": false,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "puff_sleeves",
+        "tight_sleeves",
+        "bell_sleeves",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:55.487954"
+      "created_at": "2025-12-23T15:15:34.955679"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_104.jpg",
@@ -1737,16 +2212,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "coat",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "oversized",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:11:59.566095"
+      "created_at": "2025-12-23T15:15:39.322226"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_058.jpg",
@@ -1756,17 +2237,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "regular_fit",
+        "short_sleeves",
+        "tight_sleeves",
+        "slim_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:04.074588"
+      "created_at": "2025-12-23T15:15:43.559687"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_070.jpg",
@@ -1776,17 +2263,23 @@
       "src_month": 12,
       "primary_color": "beige",
       "colors": [
-        "grey",
         "black",
+        "grey",
         "beige"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "square_neck",
+        "slim_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:08.281675"
+      "created_at": "2025-12-23T15:15:47.690501"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_064.jpg",
@@ -1800,11 +2293,17 @@
       ],
       "is_multicolor": false,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "straight",
+        "oversized",
+        "bell_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:12.565935"
+      "created_at": "2025-12-23T15:15:51.883354"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_065.jpg",
@@ -1822,7 +2321,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "multi_female_subjects",
-      "created_at": "2025-12-21T18:12:16.865429"
+      "created_at": "2025-12-23T15:15:55.964416"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_071.jpg",
@@ -1832,17 +2331,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "oversized",
+        "three_quarter_sleeves",
+        "bell_sleeves",
+        "tight_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:17.229173"
+      "created_at": "2025-12-23T15:15:56.303946"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_059.jpg",
@@ -1853,16 +2358,22 @@
       "primary_color": "ivory",
       "colors": [
         "metallic",
-        "grey",
-        "ivory"
+        "ivory",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "bra",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "v_neck",
+        "square_neck",
+        "off_shoulder",
+        "halter"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:21.533356"
+      "created_at": "2025-12-23T15:16:00.408813"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_111.jpg",
@@ -1872,16 +2383,22 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
-        "metallic"
+        "metallic",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "long_sleeves",
+        "tight_sleeves",
+        "puff_sleeves",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:26.022697"
+      "created_at": "2025-12-23T15:16:04.770478"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_105.jpg",
@@ -1891,17 +2408,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "long_sleeves",
+        "tight_sleeves",
+        "square_neck",
+        "straight"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:30.096556"
+      "created_at": "2025-12-23T15:16:08.821186"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_113.jpg",
@@ -1911,17 +2434,23 @@
       "src_month": 12,
       "primary_color": "white",
       "colors": [
-        "grey",
+        "metallic",
         "white",
-        "metallic"
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "slim_fit",
+        "regular_fit"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:34.337703"
+      "created_at": "2025-12-23T15:16:12.886280"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_107.jpg",
@@ -1931,17 +2460,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "jumpsuit",
-      "styles": [],
+      "styles": [
+        "tight_sleeves",
+        "bell_sleeves",
+        "straight",
+        "a_line",
+        "turtleneck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:38.406543"
+      "created_at": "2025-12-23T15:16:17.028841"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_098.jpg",
@@ -1951,17 +2486,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "white"
+        "white",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "puff_sleeves",
+        "tight_sleeves",
+        "short_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:42.363676"
+      "created_at": "2025-12-23T15:16:21.110519"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_067.jpg",
@@ -1971,17 +2512,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "white"
+        "white",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "bell_sleeves",
+        "tight_sleeves",
+        "long_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:46.525235"
+      "created_at": "2025-12-23T15:16:25.369113"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_073.jpg",
@@ -1991,16 +2538,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "bodysuit",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "long_sleeves",
+        "bodycon"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:50.676853"
+      "created_at": "2025-12-23T15:16:29.677078"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_072.jpg",
@@ -2014,11 +2567,17 @@
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "crew_neck",
+        "tight_sleeves",
+        "a_line",
+        "three_quarter_sleeves",
+        "v_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:55.067092"
+      "created_at": "2025-12-23T15:16:34.301428"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_066.jpg",
@@ -2033,11 +2592,17 @@
       ],
       "is_multicolor": true,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "square_neck",
+        "a_line",
+        "bell_sleeves",
+        "three_quarter_sleeves",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:12:59.153893"
+      "created_at": "2025-12-23T15:16:38.542828"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_099.jpg",
@@ -2051,11 +2616,17 @@
       ],
       "is_multicolor": false,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "straight",
+        "regular_fit",
+        "tight_sleeves",
+        "slim_fit",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:03.170354"
+      "created_at": "2025-12-23T15:16:42.735193"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_106.jpg",
@@ -2065,17 +2636,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
+        "grey",
         "beige"
       ],
       "is_multicolor": true,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "straight",
+        "oversized",
+        "long_sleeves",
+        "crew_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:07.270301"
+      "created_at": "2025-12-23T15:16:47.005006"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_112.jpg",
@@ -2085,17 +2662,23 @@
       "src_month": 12,
       "primary_color": "brown",
       "colors": [
-        "brown",
         "black",
-        "metallic"
+        "metallic",
+        "brown"
       ],
       "is_multicolor": false,
       "main_category": "coat",
-      "styles": [],
+      "styles": [
+        "oversized",
+        "bell_sleeves",
+        "long_sleeves",
+        "tight_sleeves",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:11.296857"
+      "created_at": "2025-12-23T15:16:51.120252"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_001.jpg",
@@ -2105,16 +2688,22 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "cardigan",
-      "styles": [],
+      "styles": [
+        "three_quarter_sleeves",
+        "square_neck",
+        "long_sleeves",
+        "tight_sleeves",
+        "bell_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:15.450000"
+      "created_at": "2025-12-23T15:16:55.417679"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_015.jpg",
@@ -2129,11 +2718,17 @@
       ],
       "is_multicolor": false,
       "main_category": "jacket",
-      "styles": [],
+      "styles": [
+        "sleeveless",
+        "halter",
+        "oversized",
+        "square_neck",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:19.530555"
+      "created_at": "2025-12-23T15:16:59.680807"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_029.jpg",
@@ -2143,17 +2738,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
+        "grey",
         "ivory"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "regular_fit",
+        "oversized",
+        "three_quarter_sleeves",
+        "slim_fit",
+        "bell_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:23.537070"
+      "created_at": "2025-12-23T15:17:03.886455"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_028.jpg",
@@ -2168,11 +2769,17 @@
       ],
       "is_multicolor": false,
       "main_category": "bra",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "halter",
+        "tight_sleeves",
+        "crew_neck",
+        "off_shoulder"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:27.618590"
+      "created_at": "2025-12-23T15:17:08.064625"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_014.jpg",
@@ -2182,17 +2789,23 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
         "black",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "oversized",
+        "straight",
+        "bell_sleeves",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:31.741974"
+      "created_at": "2025-12-23T15:17:12.223798"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_016.jpg",
@@ -2206,11 +2819,17 @@
       ],
       "is_multicolor": false,
       "main_category": "shorts",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "regular_fit",
+        "oversized",
+        "straight",
+        "three_quarter_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:35.801657"
+      "created_at": "2025-12-23T15:17:16.693274"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_002.jpg",
@@ -2228,7 +2847,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:13:39.894497"
+      "created_at": "2025-12-23T15:17:20.845941"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_003.jpg",
@@ -2238,16 +2857,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "jacket",
-      "styles": [],
+      "styles": [
+        "turtleneck",
+        "tight_sleeves",
+        "bell_sleeves",
+        "square_neck",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:40.018852"
+      "created_at": "2025-12-23T15:17:20.969970"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_017.jpg",
@@ -2258,16 +2883,22 @@
       "primary_color": "grey",
       "colors": [
         "black",
-        "grey",
-        "white"
+        "white",
+        "grey"
       ],
       "is_multicolor": true,
       "main_category": "pants_trousers",
-      "styles": [],
+      "styles": [
+        "sleeveless",
+        "v_neck",
+        "square_neck",
+        "turtleneck",
+        "tight_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:44.012764"
+      "created_at": "2025-12-23T15:17:25.198772"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_007.jpg",
@@ -2277,16 +2908,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "jeans",
-      "styles": [],
+      "styles": [
+        "slim_fit",
+        "straight",
+        "tight_sleeves",
+        "regular_fit",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:48.437380"
+      "created_at": "2025-12-23T15:17:29.284656"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_012.jpg",
@@ -2304,7 +2941,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:13:52.611993"
+      "created_at": "2025-12-23T15:17:33.597897"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_038.jpg",
@@ -2319,11 +2956,17 @@
       ],
       "is_multicolor": true,
       "main_category": "blazer",
-      "styles": [],
+      "styles": [
+        "short_sleeves",
+        "tight_sleeves",
+        "three_quarter_sleeves",
+        "square_neck",
+        "long_sleeves"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:52.740116"
+      "created_at": "2025-12-23T15:17:33.730218"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_004.jpg",
@@ -2333,16 +2976,22 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
-        "metallic"
+        "metallic",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "set_suit",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "halter",
+        "square_neck",
+        "three_quarter_sleeves",
+        "v_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:13:56.782293"
+      "created_at": "2025-12-23T15:17:38.659589"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_010.jpg",
@@ -2360,7 +3009,7 @@
       "segmentation_quality": "failed",
       "discard_flag": true,
       "discard_reason": "no_person_detected",
-      "created_at": "2025-12-21T18:14:01.212356"
+      "created_at": "2025-12-23T15:17:43.123248"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_011.jpg",
@@ -2370,16 +3019,22 @@
       "src_month": 12,
       "primary_color": "black",
       "colors": [
-        "grey",
-        "black"
+        "black",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "bell_sleeves",
+        "oversized",
+        "long_sleeves",
+        "three_quarter_sleeves",
+        "a_line"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:14:01.309444"
+      "created_at": "2025-12-23T15:17:43.223907"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_005.jpg",
@@ -2389,17 +3044,23 @@
       "src_month": 12,
       "primary_color": "metallic",
       "colors": [
-        "grey",
+        "metallic",
         "ivory",
-        "metallic"
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "pants_trousers",
-      "styles": [],
+      "styles": [
+        "a_line",
+        "straight",
+        "regular_fit",
+        "bell_sleeves",
+        "square_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:14:05.381904"
+      "created_at": "2025-12-23T15:17:47.313605"
     },
     {
       "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_039.jpg",
@@ -2409,16 +3070,22 @@
       "src_month": 12,
       "primary_color": "grey",
       "colors": [
-        "grey",
-        "white"
+        "white",
+        "grey"
       ],
       "is_multicolor": false,
       "main_category": "other_apparel",
-      "styles": [],
+      "styles": [
+        "long_sleeves",
+        "short_sleeves",
+        "three_quarter_sleeves",
+        "square_neck",
+        "crew_neck"
+      ],
       "segmentation_quality": "ok",
       "discard_flag": false,
       "discard_reason": null,
-      "created_at": "2025-12-21T18:14:09.447818"
+      "created_at": "2025-12-23T15:17:51.467031"
     }
   ]
 }
