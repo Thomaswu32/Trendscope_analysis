@@ -1,0 +1,123 @@
+NECKLINE_STYLES = [
+    "crew_neck",
+    "v_neck",
+    "square_neck",
+    "turtleneck",
+    "off_shoulder",
+    "one_shoulder",
+    "strapless",
+    "halter",
+]
+
+# 袖型 (Sleeve)
+SLEEVE_STYLES = [
+    "sleeveless",
+    "short_sleeve",
+    "three_quarter_sleeve",
+    "long_sleeve",
+]
+
+# 整体版型 / 长度 (Fit & Length)
+FIT_STYLES = [
+    "cropped",
+    "mini",
+    "midi",
+    "maxi",
+    "oversized",
+    "bodycon",
+    "wrap",
+    "tiered",
+]
+
+# 裤型特征 (Pants Shape)
+PANTS_STYLES = [
+    "skinny",
+    "straight_leg",
+    "wide_leg",
+    "flare_leg",
+    "bootcut",
+    "joggers",
+    "cargo",
+]
+
+# 外套特征 (Outerwear Type)
+OUTERWEAR_STYLES = [
+    "puffer",
+    "trench",
+    "bomber",
+    "parka",
+    "peacoat",
+    "varsity",
+    "overcoat",
+    "double_breasted",
+]
+
+# 细节装饰 (Details)
+DETAIL_STYLES = [
+    "graphic",
+    "belted",
+    "button_up",
+]
+
+# 所有版型标签
+ALL_STYLE_LABELS = (
+    NECKLINE_STYLES +
+    SLEEVE_STYLES +
+    FIT_STYLES +
+    PANTS_STYLES +
+    OUTERWEAR_STYLES +
+    DETAIL_STYLES 
+)
+
+# 版型标签对应的CLIP文本描述
+STYLE_PROMPTS = {
+    # --- 领型 (Neckline) ---
+    "crew_neck": "a photo of a crew neck top, round neckline, clothing item",
+    "v_neck": "a photo of a top with a V-neck neckline, clothing item",
+    "square_neck": "a photo of a top with a square neckline, clothing item",
+    "turtleneck": "a photo of a turtleneck top, high collar covering the neck, clothing item",
+    "off_shoulder": "a photo of an off-shoulder top, exposed shoulders, clothing item",
+    "one_shoulder": "a photo of a one-shoulder top, asymmetrical neckline, single shoulder strap, clothing item",
+    "strapless": "a photo of a strapless top or dress, bandeau or tube style, clothing item",
+    "halter": "a photo of a halter neck top, straps tied behind the neck, clothing item",
+
+    # --- 袖型 (Sleeve) ---
+    "sleeveless": "a photo of a sleeveless garment, no sleeves, clothing item",
+    "short_sleeve": "a photo of a short sleeve top, sleeves ending above the elbow, clothing item",
+    "three_quarter_sleeve": "a photo of three-quarter sleeves, sleeves ending at the elbow or forearm, clothing item",
+    "long_sleeve": "a photo of a long sleeve top, sleeves reaching the wrist, clothing item",
+
+    # --- 整体版型 (Fit & Length) ---
+    "cropped": "a photo of a cropped top, short length ending above the waist, clothing item",
+    "mini": "a photo of a mini skirt or dress, short hemline above the knee, clothing item",
+    "midi": "a photo of a midi skirt or dress, hemline below the knee to mid-calf, clothing item",
+    "maxi": "a photo of a maxi skirt or dress, long ankle to floor length, clothing item",
+    "oversized": "a photo of an oversized, loose-fitting, baggy garment, clothing item",
+    "bodycon": "a photo of a bodycon dress or top, tight-fitting silhouette, clothing item",
+    "wrap": "a photo of a wrap style dress or blouse, crossover front, tied waist, clothing item",
+    "tiered": "a photo of a tiered skirt or dress, layered ruffles design, clothing item",
+
+    # --- 裤型 (Pants) ---
+    "skinny": "a photo of skinny fit pants, tight-fitting legs, clothing item",
+    "straight_leg": "a photo of straight-leg pants, uniform width silhouette, clothing item",
+    "wide_leg": "a photo of wide-leg pants, loose fit from hip to hem, clothing item",
+    "flare_leg": "a photo of flare pants, bell-bottoms, wide flare at hem, clothing item",
+    "bootcut": "a photo of bootcut pants, slight flare at the hem, clothing item",
+    "joggers": "a photo of jogger pants with elastic ankle cuffs, clothing item",
+    "cargo": "a photo of cargo pants with utility pockets on the legs, clothing item",
+
+    # --- 外套 (Outerwear) ---
+    "puffer": "a photo of a puffer jacket, quilted padded outerwear, clothing item",
+    "trench": "a photo of a trench coat, belted outerwear with lapels, clothing item",
+    "bomber": "a photo of a bomber jacket, zip-up with ribbed cuffs and hem, clothing item",
+    "parka": "a photo of a parka, hooded insulated winter coat, longer outerwear, clothing item",
+    "peacoat": "a photo of a peacoat, short double-breasted wool coat with wide lapels, clothing item",
+    "varsity": "a photo of a varsity letterman jacket, contrasting sleeves, ribbed collar and cuffs, clothing item",
+    "overcoat": "a photo of a formal long wool overcoat, tailored straight silhouette, knee-length or longer, clothing item",
+    "double_breasted": "a photo of a double-breasted jacket or coat, two rows of buttons, clothing item",
+
+    # --- 细节 (Details) ---
+    "graphic": "a photo of a clothing item with a large graphic print, logo, or text",
+    "belted": "a photo of a clothing item with a waist belt or sash",
+    "button_up": "a photo of a button-up shirt, front button placket, collared top",
+}

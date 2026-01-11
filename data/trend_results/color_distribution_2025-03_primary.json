@@ -1,0 +1,95 @@
+{
+  "year": 2025,
+  "month": 3,
+  "mode": "primary",
+  "include_other": false,
+  "total_samples": 6247,
+  "colors": [
+    {
+      "color": "black",
+      "count": 1916,
+      "share": 0.30670721946534335
+    },
+    {
+      "color": "grey",
+      "count": 1730,
+      "share": 0.27693292780534656
+    },
+    {
+      "color": "metallic",
+      "count": 1126,
+      "share": 0.18024651832879782
+    },
+    {
+      "color": "beige",
+      "count": 399,
+      "share": 0.06387065791579959
+    },
+    {
+      "color": "brown",
+      "count": 394,
+      "share": 0.06307027373139107
+    },
+    {
+      "color": "white",
+      "count": 207,
+      "share": 0.03313590523451257
+    },
+    {
+      "color": "ivory",
+      "count": 147,
+      "share": 0.023531295021610374
+    },
+    {
+      "color": "burgundy",
+      "count": 128,
+      "share": 0.020489835120858012
+    },
+    {
+      "color": "pink",
+      "count": 66,
+      "share": 0.010565071234192413
+    },
+    {
+      "color": "red",
+      "count": 49,
+      "share": 0.007843765007203457
+    },
+    {
+      "color": "coral",
+      "count": 35,
+      "share": 0.0056026892908596125
+    },
+    {
+      "color": "blue_green",
+      "count": 19,
+      "share": 0.003041459900752361
+    },
+    {
+      "color": "blue",
+      "count": 10,
+      "share": 0.0016007683688170323
+    },
+    {
+      "color": "orange",
+      "count": 8,
+      "share": 0.0012806146950536258
+    },
+    {
+      "color": "purple",
+      "count": 8,
+      "share": 0.0012806146950536258
+    },
+    {
+      "color": "yellow",
+      "count": 4,
+      "share": 0.0006403073475268129
+    },
+    {
+      "color": "green",
+      "count": 1,
+      "share": 0.00016007683688170322
+    }
+  ],
+  "generated_at": "2025-12-25T02:53:33.422937"
+}

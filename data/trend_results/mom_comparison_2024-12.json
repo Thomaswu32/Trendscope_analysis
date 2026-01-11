@@ -1,0 +1,2664 @@
+{
+  "comparison_type": "mom",
+  "current_month": "2024-12",
+  "previous_month": "2024-11",
+  "current_total_samples": 3202,
+  "previous_total_samples": 3318,
+  "status": "success",
+  "top_trends": [
+    {
+      "rank": 1,
+      "primary_color": "black",
+      "main_category": "jeans",
+      "count": 223,
+      "share": 0.06964397251717676,
+      "sample_images": [
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_086.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_086.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "a_line",
+            "turtleneck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_153.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_153.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "a_line",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_399.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_399.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "oversized",
+            "regular_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_061.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_061.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "straight",
+            "regular_fit",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_018.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_018.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "a_line",
+            "bell_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_346.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_346.jpg",
+          "styles": [
+            "straight",
+            "oversized",
+            "a_line",
+            "sleeveless",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_117.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_117.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_309.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_309.jpg",
+          "styles": [
+            "straight",
+            "turtleneck",
+            "a_line",
+            "crew_neck",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_305.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_305.jpg",
+          "styles": [
+            "straight",
+            "slim_fit",
+            "a_line",
+            "regular_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_213.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_213.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "a_line",
+            "square_neck",
+            "slim_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "primary_color": "grey",
+      "main_category": "jeans",
+      "count": 201,
+      "share": 0.06277326670830731,
+      "sample_images": [
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_317.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_317.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "a_line",
+            "oversized",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_380.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_380.jpg",
+          "styles": [
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "slim_fit",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_236.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_236.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_403.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_403.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_178.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_178.jpg",
+          "styles": [
+            "tight_sleeves",
+            "short_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_205.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_205.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_329.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_329.jpg",
+          "styles": [
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit",
+            "straight",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_313.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_313.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "v_neck",
+            "long_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_017.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_017.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "bodycon",
+            "straight",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_278.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_278.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit",
+            "oversized",
+            "short_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "primary_color": "black",
+      "main_category": "other_apparel",
+      "count": 165,
+      "share": 0.051530293566520925,
+      "sample_images": [
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_458.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_458.jpg",
+          "styles": [
+            "a_line",
+            "crew_neck",
+            "turtleneck",
+            "long_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_287.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_287.jpg",
+          "styles": [
+            "a_line",
+            "halter",
+            "bell_sleeves",
+            "turtleneck",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_172.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_172.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_181.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_181.jpg",
+          "styles": [
+            "halter",
+            "square_neck",
+            "v_neck",
+            "crew_neck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_358.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_358.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "long_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_035.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_035.jpg",
+          "styles": [
+            "straight",
+            "crew_neck",
+            "tight_sleeves",
+            "a_line",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_278.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_278.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "tight_sleeves",
+            "sleeveless",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_186.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_186.jpg",
+          "styles": [
+            "turtleneck",
+            "square_neck",
+            "puff_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_061.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_061.jpg",
+          "styles": [
+            "turtleneck",
+            "crew_neck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_454.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_454.jpg",
+          "styles": [
+            "a_line",
+            "square_neck",
+            "bell_sleeves",
+            "oversized",
+            "turtleneck"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "primary_color": "grey",
+      "main_category": "other_apparel",
+      "count": 100,
+      "share": 0.03123048094940662,
+      "sample_images": [
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_144.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_144.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "short_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_172.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_172.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_347.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_347.jpg",
+          "styles": [
+            "a_line",
+            "turtleneck",
+            "halter",
+            "tight_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_151.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_151.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "long_sleeves",
+            "short_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_113.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_113.jpg",
+          "styles": [
+            "turtleneck",
+            "puff_sleeves",
+            "bell_sleeves",
+            "tight_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_156.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_156.jpg",
+          "styles": [
+            "turtleneck",
+            "puff_sleeves",
+            "long_sleeves",
+            "bell_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_038.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_038.jpg",
+          "styles": [
+            "long_sleeves",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_006.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_006.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "oversized",
+            "three_quarter_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_175.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_175.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "regular_fit",
+            "straight",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_219.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_219.jpg",
+          "styles": [
+            "long_sleeves",
+            "turtleneck",
+            "crew_neck",
+            "tight_sleeves",
+            "straight"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "primary_color": "black",
+      "main_category": "snow_pants",
+      "count": 84,
+      "share": 0.02623360399750156,
+      "sample_images": [
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_326.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_326.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_194.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_194.jpg",
+          "styles": [
+            "regular_fit",
+            "a_line",
+            "tight_sleeves",
+            "straight",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_066.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_066.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "long_sleeves",
+            "turtleneck",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_075.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_075.jpg",
+          "styles": [
+            "regular_fit",
+            "a_line",
+            "straight",
+            "oversized",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_035.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_035.jpg",
+          "styles": [
+            "straight",
+            "oversized",
+            "sleeveless",
+            "a_line",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_193.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_193.jpg",
+          "styles": [
+            "tight_sleeves",
+            "turtleneck",
+            "a_line",
+            "straight",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_093.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_093.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_058.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_058.jpg",
+          "styles": [
+            "regular_fit",
+            "square_neck",
+            "turtleneck",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_105.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_105.jpg",
+          "styles": [
+            "regular_fit",
+            "a_line",
+            "straight",
+            "oversized",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_258.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_258.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "bell_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "primary_color": "black",
+      "main_category": "set_suit",
+      "count": 76,
+      "share": 0.023735165521549032,
+      "sample_images": [
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_196.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_196.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "puff_sleeves",
+            "tight_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_060.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_060.jpg",
+          "styles": [
+            "off_shoulder",
+            "bell_sleeves",
+            "puff_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_135.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_135.jpg",
+          "styles": [
+            "a_line",
+            "sleeveless",
+            "square_neck",
+            "halter",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_205.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_205.jpg",
+          "styles": [
+            "bell_sleeves",
+            "a_line",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_294.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_294.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_353.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_353.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "bell_sleeves",
+            "a_line",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_080.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_080.jpg",
+          "styles": [
+            "puff_sleeves",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_037.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_037.jpg",
+          "styles": [
+            "a_line",
+            "halter",
+            "straight",
+            "sleeveless",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_289.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_289.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "square_neck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_158.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_158.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "slim_fit",
+            "halter",
+            "regular_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "primary_color": "black",
+      "main_category": "pants_trousers",
+      "count": 68,
+      "share": 0.021236727045596503,
+      "sample_images": [
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_163.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_163.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "slim_fit",
+            "turtleneck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_062.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_062.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_143.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_143.jpg",
+          "styles": [
+            "regular_fit",
+            "oversized",
+            "a_line",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_128.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_128.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "turtleneck",
+            "bell_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_118.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_118.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "a_line",
+            "straight",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_211.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_211.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_055.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_055.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "oversized",
+            "regular_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_139.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_139.jpg",
+          "styles": [
+            "regular_fit",
+            "tight_sleeves",
+            "a_line",
+            "oversized",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_108.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_108.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "regular_fit",
+            "oversized",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_103.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_103.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "a_line",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "primary_color": "metallic",
+      "main_category": "other_apparel",
+      "count": 64,
+      "share": 0.019987507807620236,
+      "sample_images": [
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_310.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_310.jpg",
+          "styles": [
+            "long_sleeves",
+            "tight_sleeves",
+            "crew_neck",
+            "short_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_094.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_094.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "bell_sleeves",
+            "short_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_176.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_176.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "square_neck",
+            "short_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_282.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_282.jpg",
+          "styles": [
+            "bell_sleeves",
+            "long_sleeves",
+            "puff_sleeves",
+            "turtleneck",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_345.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_345.jpg",
+          "styles": [
+            "bell_sleeves",
+            "a_line",
+            "puff_sleeves",
+            "halter",
+            "v_neck"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_010.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_010.jpg",
+          "styles": [
+            "straight",
+            "long_sleeves",
+            "bell_sleeves",
+            "a_line",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_322.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_322.jpg",
+          "styles": [
+            "square_neck",
+            "short_sleeves",
+            "bell_sleeves",
+            "puff_sleeves",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_044.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_044.jpg",
+          "styles": [
+            "turtleneck",
+            "bell_sleeves",
+            "long_sleeves",
+            "sleeveless",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_025.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_025.jpg",
+          "styles": [
+            "long_sleeves",
+            "turtleneck",
+            "crew_neck",
+            "tight_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_358.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_358.jpg",
+          "styles": [
+            "sleeveless",
+            "three_quarter_sleeves",
+            "crew_neck",
+            "halter",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "primary_color": "metallic",
+      "main_category": "jeans",
+      "count": 63,
+      "share": 0.01967520299812617,
+      "sample_images": [
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_066.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_066.jpg",
+          "styles": [
+            "straight",
+            "oversized",
+            "tight_sleeves",
+            "regular_fit",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_120.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_120.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_007.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_007.jpg",
+          "styles": [
+            "straight",
+            "slim_fit",
+            "tight_sleeves",
+            "regular_fit",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_381.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_381.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_041.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_041.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "square_neck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_252.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_252.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "oversized",
+            "tight_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_100.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_100.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "regular_fit",
+            "square_neck",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_181.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_181.jpg",
+          "styles": [
+            "straight",
+            "oversized",
+            "a_line",
+            "tight_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_346.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_346.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bell_sleeves",
+            "puff_sleeves",
+            "long_sleeves",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_366.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_366.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "oversized",
+            "a_line",
+            "slim_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "primary_color": "grey",
+      "main_category": "set_suit",
+      "count": 62,
+      "share": 0.019362898188632106,
+      "sample_images": [
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_164.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_164.jpg",
+          "styles": [
+            "square_neck",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "halter",
+            "v_neck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_065.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_065.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "a_line",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_251.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_251.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "slim_fit",
+            "regular_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_114.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_114.jpg",
+          "styles": [
+            "long_sleeves",
+            "oversized",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_239.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_239.jpg",
+          "styles": [
+            "bell_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_278.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_278.jpg",
+          "styles": [
+            "v_neck",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "square_neck",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_275.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_275.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "v_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_030.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_030.jpg",
+          "styles": [
+            "puff_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "bell_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_151.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_151.jpg",
+          "styles": [
+            "bell_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "turtleneck",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_448.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_448.jpg",
+          "styles": [
+            "a_line",
+            "bell_sleeves",
+            "oversized",
+            "straight",
+            "square_neck"
+          ]
+        }
+      ]
+    }
+  ],
+  "rising_trends": [
+    {
+      "primary_color": "black",
+      "main_category": "jeans",
+      "current_count": 223,
+      "current_share": 0.06964397251717676,
+      "previous_count": 213,
+      "previous_share": 0.06419529837251356,
+      "absolute_change": 0.005448674144663199,
+      "change_percentage_points": 0.54,
+      "sample_images": [
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_117.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_117.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_019.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_019.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "slim_fit",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_212.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_212.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "slim_fit",
+            "tight_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_018.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_018.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "a_line",
+            "bell_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_081.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_081.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_103.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_103.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_170.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_170.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "a_line",
+            "oversized",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_373.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_373.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "tight_sleeves",
+            "turtleneck",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_153.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_153.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "a_line",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_077.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_077.jpg",
+          "styles": [
+            "straight",
+            "square_neck",
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "black",
+      "main_category": "bodysuit",
+      "current_count": 25,
+      "current_share": 0.007807620237351655,
+      "previous_count": 14,
+      "previous_share": 0.004219409282700422,
+      "absolute_change": 0.0035882109546512336,
+      "change_percentage_points": 0.36,
+      "sample_images": [
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_028.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_028.jpg",
+          "styles": [
+            "a_line",
+            "halter",
+            "square_neck",
+            "v_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_302.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_302.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_064.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_064.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "turtleneck",
+            "long_sleeves",
+            "short_sleeves",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_318.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_318.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "tight_sleeves",
+            "v_neck",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_309.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_309.jpg",
+          "styles": [
+            "v_neck",
+            "halter",
+            "sleeveless",
+            "square_neck",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_357.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_357.jpg",
+          "styles": [
+            "bodycon",
+            "tight_sleeves",
+            "turtleneck",
+            "slim_fit",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_194.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_194.jpg",
+          "styles": [
+            "square_neck",
+            "halter",
+            "off_shoulder",
+            "a_line",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_168.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_168.jpg",
+          "styles": [
+            "sleeveless",
+            "square_neck",
+            "a_line",
+            "straight",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_285.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_285.jpg",
+          "styles": [
+            "long_sleeves",
+            "v_neck",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_168.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_168.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "square_neck",
+            "halter",
+            "off_shoulder"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "black",
+      "main_category": "other_apparel",
+      "current_count": 165,
+      "current_share": 0.051530293566520925,
+      "previous_count": 161,
+      "previous_share": 0.04852320675105485,
+      "absolute_change": 0.0030070868154660757,
+      "change_percentage_points": 0.3,
+      "sample_images": [
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_111.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_111.jpg",
+          "styles": [
+            "puff_sleeves",
+            "crew_neck",
+            "turtleneck",
+            "straight",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_070.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_070.jpg",
+          "styles": [
+            "turtleneck",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "a_line",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_037.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_037.jpg",
+          "styles": [
+            "turtleneck",
+            "bell_sleeves",
+            "oversized",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_061.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_061.jpg",
+          "styles": [
+            "turtleneck",
+            "crew_neck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_259.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_259.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "turtleneck",
+            "v_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_130.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_130.jpg",
+          "styles": [
+            "turtleneck",
+            "oversized",
+            "tight_sleeves",
+            "crew_neck",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_065.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_065.jpg",
+          "styles": [
+            "turtleneck",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "crew_neck",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_455.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_455.jpg",
+          "styles": [
+            "turtleneck",
+            "a_line",
+            "straight",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_256.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_256.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "turtleneck",
+            "halter",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_298.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_298.jpg",
+          "styles": [
+            "oversized",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "square_neck"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "metallic",
+      "main_category": "pants_trousers",
+      "current_count": 30,
+      "current_share": 0.009369144284821987,
+      "previous_count": 23,
+      "previous_share": 0.006931886678722122,
+      "absolute_change": 0.0024372576060998647,
+      "change_percentage_points": 0.24,
+      "sample_images": [
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_386.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_386.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "three_quarter_sleeves",
+            "a_line",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_047.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_047.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "long_sleeves",
+            "bell_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_357.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_357.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "oversized",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_137.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_137.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves",
+            "straight",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_235.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_235.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "slim_fit",
+            "a_line",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_475.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_475.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "slim_fit",
+            "regular_fit",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_063.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_063.jpg",
+          "styles": [
+            "slim_fit",
+            "regular_fit",
+            "tight_sleeves",
+            "square_neck",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_201.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_201.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "a_line",
+            "slim_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_162.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_162.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "regular_fit",
+            "bell_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_332.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_332.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "straight",
+            "turtleneck",
+            "regular_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "black",
+      "main_category": "snow_pants",
+      "current_count": 84,
+      "current_share": 0.02623360399750156,
+      "previous_count": 79,
+      "previous_share": 0.023809523809523808,
+      "absolute_change": 0.0024240801879777535,
+      "change_percentage_points": 0.24,
+      "sample_images": [
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_197.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_197.jpg",
+          "styles": [
+            "tight_sleeves",
+            "a_line",
+            "turtleneck",
+            "regular_fit",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_444.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_444.jpg",
+          "styles": [
+            "a_line",
+            "square_neck",
+            "straight",
+            "bell_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_326.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_326.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_204.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_204.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_280.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_280.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_201.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_201.jpg",
+          "styles": [
+            "slim_fit",
+            "tight_sleeves",
+            "long_sleeves",
+            "regular_fit",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_172.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_172.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_394.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_394.jpg",
+          "styles": [
+            "slim_fit",
+            "regular_fit",
+            "tight_sleeves",
+            "a_line",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_006.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_006.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_436.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_436.jpg",
+          "styles": [
+            "bell_sleeves",
+            "a_line",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "oversized"
+          ]
+        }
+      ]
+    }
+  ],
+  "falling_trends": [
+    {
+      "primary_color": "grey",
+      "main_category": "jeans",
+      "current_count": 201,
+      "current_share": 0.06277326670830731,
+      "previous_count": 222,
+      "previous_share": 0.06690777576853527,
+      "absolute_change": -0.004134509060227956,
+      "change_percentage_points": -0.41,
+      "sample_images": [
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_290.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_290.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "straight",
+            "regular_fit",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_048.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_048.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_246.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_246.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "oversized",
+            "a_line",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_076.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_076.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "slim_fit",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_459.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_459.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "tight_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_196.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_196.jpg",
+          "styles": [
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_089.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_089.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "oversized",
+            "slim_fit",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_176.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_176.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_214.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_214.jpg",
+          "styles": [
+            "regular_fit",
+            "sleeveless",
+            "short_sleeves",
+            "a_line",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_085.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_085.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "a_line",
+            "tight_sleeves",
+            "oversized"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "grey",
+      "main_category": "other_apparel",
+      "current_count": 100,
+      "current_share": 0.03123048094940662,
+      "previous_count": 117,
+      "previous_share": 0.0352622061482821,
+      "absolute_change": -0.0040317251988754785,
+      "change_percentage_points": -0.4,
+      "sample_images": [
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_416.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_416.jpg",
+          "styles": [
+            "off_shoulder",
+            "a_line",
+            "square_neck",
+            "halter",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_348.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_348.jpg",
+          "styles": [
+            "long_sleeves",
+            "crew_neck",
+            "short_sleeves",
+            "a_line",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_223.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_223.jpg",
+          "styles": [
+            "puff_sleeves",
+            "regular_fit",
+            "oversized",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_175.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_175.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "regular_fit",
+            "straight",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_223.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_223.jpg",
+          "styles": [
+            "bodycon",
+            "regular_fit",
+            "straight",
+            "turtleneck",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_339.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_339.jpg",
+          "styles": [
+            "turtleneck",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_156.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_156.jpg",
+          "styles": [
+            "turtleneck",
+            "puff_sleeves",
+            "long_sleeves",
+            "bell_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_165.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_165.jpg",
+          "styles": [
+            "bell_sleeves",
+            "v_neck",
+            "square_neck",
+            "off_shoulder",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_233.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_233.jpg",
+          "styles": [
+            "tight_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "regular_fit",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_008.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_008.jpg",
+          "styles": [
+            "a_line",
+            "crew_neck",
+            "square_neck",
+            "bell_sleeves",
+            "three_quarter_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "grey",
+      "main_category": "snow_pants",
+      "current_count": 27,
+      "current_share": 0.008432229856339788,
+      "previous_count": 40,
+      "previous_share": 0.012055455093429777,
+      "absolute_change": -0.003623225237089989,
+      "change_percentage_points": -0.36,
+      "sample_images": [
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_470.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_470.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_386.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_386.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit",
+            "straight",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_203.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_203.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "oversized",
+            "square_neck",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_214.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_214.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves",
+            "square_neck",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_277.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_277.jpg",
+          "styles": [
+            "a_line",
+            "oversized",
+            "turtleneck",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_056.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_056.jpg",
+          "styles": [
+            "regular_fit",
+            "oversized",
+            "tight_sleeves",
+            "long_sleeves",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_329.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_329.jpg",
+          "styles": [
+            "regular_fit",
+            "oversized",
+            "straight",
+            "square_neck",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_197.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_197.jpg",
+          "styles": [
+            "regular_fit",
+            "a_line",
+            "straight",
+            "oversized",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_148.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_148.jpg",
+          "styles": [
+            "regular_fit",
+            "tight_sleeves",
+            "bell_sleeves",
+            "a_line",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_031.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_031.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "a_line",
+            "straight"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "metallic",
+      "main_category": "other_apparel",
+      "current_count": 64,
+      "current_share": 0.019987507807620236,
+      "previous_count": 77,
+      "previous_share": 0.023206751054852322,
+      "absolute_change": -0.0032192432472320856,
+      "change_percentage_points": -0.32,
+      "sample_images": [
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_245.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_245.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "turtleneck",
+            "bell_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_308.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_308.jpg",
+          "styles": [
+            "long_sleeves",
+            "regular_fit",
+            "three_quarter_sleeves",
+            "straight",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_415.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_415.jpg",
+          "styles": [
+            "long_sleeves",
+            "sleeveless",
+            "oversized",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_452.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_452.jpg",
+          "styles": [
+            "bell_sleeves",
+            "long_sleeves",
+            "straight",
+            "three_quarter_sleeves",
+            "puff_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_368.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_368.jpg",
+          "styles": [
+            "regular_fit",
+            "short_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_056.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_056.jpg",
+          "styles": [
+            "short_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_052.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_052.jpg",
+          "styles": [
+            "oversized",
+            "turtleneck",
+            "crew_neck",
+            "tight_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_350.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_350.jpg",
+          "styles": [
+            "crew_neck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "short_sleeves",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_387.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_387.jpg",
+          "styles": [
+            "a_line",
+            "halter",
+            "turtleneck",
+            "regular_fit",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_287.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_287.jpg",
+          "styles": [
+            "halter",
+            "square_neck",
+            "bell_sleeves",
+            "off_shoulder",
+            "puff_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "black",
+      "main_category": "sweater",
+      "current_count": 33,
+      "current_share": 0.010306058713304185,
+      "previous_count": 42,
+      "previous_share": 0.012658227848101266,
+      "absolute_change": -0.002352169134797081,
+      "change_percentage_points": -0.24,
+      "sample_images": [
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_293.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_293.jpg",
+          "styles": [
+            "bell_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "square_neck",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_041.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_041.jpg",
+          "styles": [
+            "turtleneck",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "a_line",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_207.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_207.jpg",
+          "styles": [
+            "slim_fit",
+            "straight",
+            "long_sleeves",
+            "oversized",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_128.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_128.jpg",
+          "styles": [
+            "long_sleeves",
+            "v_neck",
+            "oversized",
+            "turtleneck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_073.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_073.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "v_neck",
+            "long_sleeves",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_395.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_395.jpg",
+          "styles": [
+            "turtleneck",
+            "three_quarter_sleeves",
+            "a_line",
+            "crew_neck",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_042.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_042.jpg",
+          "styles": [
+            "puff_sleeves",
+            "turtleneck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_133.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_133.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_219.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/casual winter outfits women 30s_casual_winter_outfits_women_30s_pinterest_219.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "crew_neck",
+            "tight_sleeves",
+            "puff_sleeves"
+          ]
+        },
+        {
+          "image_id": "winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_173.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/winter dress outfits women 30s_winter_dress_outfits_women_30s_pinterest_173.jpg",
+          "styles": [
+            "turtleneck",
+            "a_line",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "straight"
+          ]
+        }
+      ]
+    }
+  ],
+  "emerging_trends": [
+    {
+      "primary_color": "ivory",
+      "main_category": "jumpsuit",
+      "current_count": 3,
+      "current_share": 0.0009369144284821987,
+      "previous_count": 0,
+      "previous_share": 0,
+      "absolute_change": 0.0009369144284821987,
+      "change_percentage_points": 0.09,
+      "sample_images": [
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_250.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_250.jpg",
+          "styles": [
+            "short_sleeves",
+            "regular_fit",
+            "square_neck",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_199.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_199.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "tight_sleeves",
+            "sleeveless",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_219.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-12/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_219.jpg",
+          "styles": [
+            "square_neck",
+            "a_line",
+            "tight_sleeves",
+            "straight",
+            "regular_fit"
+          ]
+        }
+      ]
+    }
+  ],
+  "disappearing_trends": [
+    {
+      "primary_color": "blue",
+      "main_category": "jeans",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 5,
+      "previous_share": 0.0015069318866787222,
+      "absolute_change": -0.0015069318866787222,
+      "change_percentage_points": -0.15,
+      "sample_images": [
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_324.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_324.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_031.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_031.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "slim_fit",
+            "long_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_438.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_438.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "square_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_103.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_103.jpg",
+          "styles": [
+            "slim_fit",
+            "regular_fit",
+            "tight_sleeves",
+            "straight",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "sweater outfits women 30s_sweater_outfits_women_30s_pinterest_102.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/sweater outfits women 30s_sweater_outfits_women_30s_pinterest_102.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "a_line"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "beige",
+      "main_category": "romper",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 5,
+      "previous_share": 0.0015069318866787222,
+      "absolute_change": -0.0015069318866787222,
+      "change_percentage_points": -0.15,
+      "sample_images": [
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_201.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_201.jpg",
+          "styles": [
+            "square_neck",
+            "halter",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "sleeveless"
+          ]
+        },
+        {
+          "image_id": "fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_397.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/fall to winter outfits women 30s_fall_to_winter_outfits_women_30s_pinterest_397.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_470.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_470.jpg",
+          "styles": [
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck",
+            "regular_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_426.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_426.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "tight_sleeves",
+            "a_line",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "transitional outfits women 30s_transitional_outfits_women_30s_pinterest_435.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/transitional outfits women 30s_transitional_outfits_women_30s_pinterest_435.jpg",
+          "styles": [
+            "oversized",
+            "puff_sleeves",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "grey",
+      "main_category": "leggings",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 4,
+      "previous_share": 0.0012055455093429777,
+      "absolute_change": -0.0012055455093429777,
+      "change_percentage_points": -0.12,
+      "sample_images": [
+        {
+          "image_id": "holiday outfits women 30s_holiday_outfits_women_30s_pinterest_016.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/holiday outfits women 30s_holiday_outfits_women_30s_pinterest_016.jpg",
+          "styles": [
+            "bodycon",
+            "turtleneck",
+            "tight_sleeves",
+            "slim_fit",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_409.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_409.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "tight_sleeves",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_154.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/winter work outfits women 30s_winter_work_outfits_women_30s_pinterest_154.jpg",
+          "styles": [
+            "turtleneck",
+            "tight_sleeves",
+            "bodycon",
+            "long_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_pinterest_295.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-11/jeans outfits women 30s_jeans_outfits_women_30s_pinterest_295.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "straight",
+            "bodycon",
+            "regular_fit"
+          ]
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-12-25T02:53:32.860934"
+}
