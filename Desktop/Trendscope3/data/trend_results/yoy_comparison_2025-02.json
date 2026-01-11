@@ -1,0 +1,3033 @@
+{
+  "comparison_type": "yoy",
+  "current_month": "2025-02",
+  "previous_month": "2024-02",
+  "current_total_samples": 4639,
+  "previous_total_samples": 6137,
+  "status": "success",
+  "top_trends": [
+    {
+      "rank": 1,
+      "primary_color": "black",
+      "main_category": "jeans",
+      "count": 253,
+      "share": 0.054537615865488255,
+      "sample_images": [
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_130.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_130.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_328.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_328.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "turtleneck",
+            "slim_fit",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_069.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_069.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "square_neck",
+            "straight",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_218.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_218.jpg",
+          "styles": [
+            "regular_fit",
+            "tight_sleeves",
+            "straight",
+            "slim_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_125.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_125.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "straight",
+            "slim_fit",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_234.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_234.jpg",
+          "styles": [
+            "straight",
+            "slim_fit",
+            "turtleneck",
+            "a_line",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_046.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring pants women 30s_spring_pants_women_30s_046.jpg",
+          "styles": [
+            "tight_sleeves",
+            "turtleneck",
+            "a_line",
+            "straight",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_293.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_293.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "slim_fit",
+            "a_line",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_089.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_089.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_326.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_326.jpg",
+          "styles": [
+            "bell_sleeves",
+            "straight",
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "primary_color": "grey",
+      "main_category": "jeans",
+      "count": 245,
+      "share": 0.05281310627290364,
+      "sample_images": [
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_060.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_060.jpg",
+          "styles": [
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit",
+            "straight",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_092.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_092.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "bodycon",
+            "off_shoulder",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_149.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_149.jpg",
+          "styles": [
+            "tight_sleeves",
+            "oversized",
+            "regular_fit",
+            "long_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_047.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_047.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit",
+            "straight",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_129.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_129.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "regular_fit",
+            "bell_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_082.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_082.jpg",
+          "styles": [
+            "oversized",
+            "regular_fit",
+            "a_line",
+            "straight",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_114.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_114.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_388.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_388.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_455.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_455.jpg",
+          "styles": [
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "long_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_045.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_045.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "three_quarter_sleeves",
+            "a_line"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "primary_color": "black",
+      "main_category": "other_apparel",
+      "count": 171,
+      "share": 0.036861392541496014,
+      "sample_images": [
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_122.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_122.jpg",
+          "styles": [
+            "a_line",
+            "three_quarter_sleeves",
+            "straight",
+            "short_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_022.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_022.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "turtleneck",
+            "long_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_050.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_050.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "square_neck",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_154.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_154.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "turtleneck",
+            "square_neck",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_086.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_086.jpg",
+          "styles": [
+            "crew_neck",
+            "straight",
+            "regular_fit",
+            "bell_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_121.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_121.jpg",
+          "styles": [
+            "long_sleeves",
+            "straight",
+            "crew_neck",
+            "regular_fit",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_073.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_073.jpg",
+          "styles": [
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "oversized",
+            "tight_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_132.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_132.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "turtleneck",
+            "halter",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_208.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_208.jpg",
+          "styles": [
+            "short_sleeves",
+            "long_sleeves",
+            "a_line",
+            "oversized",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_092.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_092.jpg",
+          "styles": [
+            "tight_sleeves",
+            "square_neck",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "primary_color": "black",
+      "main_category": "pants_trousers",
+      "count": 123,
+      "share": 0.02651433498598836,
+      "sample_images": [
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_367.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_367.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "three_quarter_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_214.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_214.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_342.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_342.jpg",
+          "styles": [
+            "square_neck",
+            "a_line",
+            "straight",
+            "tight_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_129.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_129.jpg",
+          "styles": [
+            "a_line",
+            "oversized",
+            "straight",
+            "square_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_177.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_177.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "bell_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_173.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_173.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "square_neck",
+            "regular_fit",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_181.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_181.jpg",
+          "styles": [
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "long_sleeves",
+            "puff_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_223.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_223.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "three_quarter_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_034.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_034.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_347.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_347.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "oversized",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "primary_color": "black",
+      "main_category": "snow_pants",
+      "count": 122,
+      "share": 0.026298771286915282,
+      "sample_images": [
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_175.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_175.jpg",
+          "styles": [
+            "regular_fit",
+            "a_line",
+            "straight",
+            "oversized",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_124.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_124.jpg",
+          "styles": [
+            "crew_neck",
+            "bodycon",
+            "halter",
+            "turtleneck",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_039.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_039.jpg",
+          "styles": [
+            "a_line",
+            "bodycon",
+            "tight_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_222.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_222.jpg",
+          "styles": [
+            "regular_fit",
+            "three_quarter_sleeves",
+            "straight",
+            "tight_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_378.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_378.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "tight_sleeves",
+            "bell_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_352.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_352.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "turtleneck",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_117.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_117.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_239.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_239.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_072.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_072.jpg",
+          "styles": [
+            "tight_sleeves",
+            "regular_fit",
+            "a_line",
+            "slim_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_060.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_060.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "straight",
+            "tight_sleeves",
+            "a_line"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "primary_color": "grey",
+      "main_category": "other_apparel",
+      "count": 118,
+      "share": 0.02543651649062298,
+      "sample_images": [
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_275.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_275.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "oversized",
+            "bell_sleeves",
+            "a_line",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_199.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_199.jpg",
+          "styles": [
+            "long_sleeves",
+            "turtleneck",
+            "bell_sleeves",
+            "tight_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_213.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_213.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "halter",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_133.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_133.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "turtleneck",
+            "short_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_074.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_074.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_292.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_292.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_232.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_232.jpg",
+          "styles": [
+            "puff_sleeves",
+            "bell_sleeves",
+            "turtleneck",
+            "long_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_044.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_044.jpg",
+          "styles": [
+            "puff_sleeves",
+            "bell_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_207.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_207.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "crew_neck",
+            "tight_sleeves",
+            "puff_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_048.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_048.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "bell_sleeves",
+            "off_shoulder",
+            "halter"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "primary_color": "metallic",
+      "main_category": "set_suit",
+      "count": 116,
+      "share": 0.025005389092476828,
+      "sample_images": [
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_331.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_331.jpg",
+          "styles": [
+            "long_sleeves",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_110.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_110.jpg",
+          "styles": [
+            "a_line",
+            "square_neck",
+            "bell_sleeves",
+            "short_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_105.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_105.jpg",
+          "styles": [
+            "square_neck",
+            "off_shoulder",
+            "bell_sleeves",
+            "tight_sleeves",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_094.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_094.jpg",
+          "styles": [
+            "oversized",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_024.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_024.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "oversized",
+            "bell_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_216.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_216.jpg",
+          "styles": [
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "crew_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring fashion women 30s_spring_fashion_women_30s_033.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring fashion women 30s_spring_fashion_women_30s_033.jpg",
+          "styles": [
+            "bell_sleeves",
+            "halter",
+            "puff_sleeves",
+            "sleeveless",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_338.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_338.jpg",
+          "styles": [
+            "puff_sleeves",
+            "bell_sleeves",
+            "square_neck",
+            "v_neck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_002.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_002.jpg",
+          "styles": [
+            "halter",
+            "square_neck",
+            "sleeveless",
+            "a_line",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_125.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_125.jpg",
+          "styles": [
+            "bell_sleeves",
+            "v_neck",
+            "off_shoulder",
+            "halter",
+            "square_neck"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "primary_color": "grey",
+      "main_category": "jacket",
+      "count": 114,
+      "share": 0.024574261694330676,
+      "sample_images": [
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_177.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_177.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "square_neck",
+            "three_quarter_sleeves",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_424.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_424.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "regular_fit",
+            "oversized",
+            "long_sleeves",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_011.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_011.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "regular_fit",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_110.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_110.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "puff_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_169.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_169.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "short_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_219.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_219.jpg",
+          "styles": [
+            "oversized",
+            "tight_sleeves",
+            "short_sleeves",
+            "puff_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_051.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_051.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "oversized",
+            "tight_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_157.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_157.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "square_neck",
+            "three_quarter_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_109.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_109.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "oversized",
+            "long_sleeves",
+            "bell_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_244.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_244.jpg",
+          "styles": [
+            "square_neck",
+            "halter",
+            "tight_sleeves",
+            "puff_sleeves",
+            "bell_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "primary_color": "metallic",
+      "main_category": "cardigan",
+      "count": 111,
+      "share": 0.023927570597111446,
+      "sample_images": [
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_186.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_186.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "tight_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_125.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_125.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_113.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_113.jpg",
+          "styles": [
+            "v_neck",
+            "square_neck",
+            "bell_sleeves",
+            "straight",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_194.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_194.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_215.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_215.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "crew_neck",
+            "regular_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_185.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_185.jpg",
+          "styles": [
+            "v_neck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_137.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_137.jpg",
+          "styles": [
+            "long_sleeves",
+            "crew_neck",
+            "three_quarter_sleeves",
+            "square_neck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_110.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_110.jpg",
+          "styles": [
+            "square_neck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_270.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_270.jpg",
+          "styles": [
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "puff_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_204.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_204.jpg",
+          "styles": [
+            "bell_sleeves",
+            "oversized",
+            "long_sleeves",
+            "puff_sleeves",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "primary_color": "metallic",
+      "main_category": "other_apparel",
+      "count": 98,
+      "share": 0.02112524250916146,
+      "sample_images": [
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_108.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_108.jpg",
+          "styles": [
+            "puff_sleeves",
+            "square_neck",
+            "bell_sleeves",
+            "crew_neck",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring dresses women 30s_spring_dresses_women_30s_020.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring dresses women 30s_spring_dresses_women_30s_020.jpg",
+          "styles": [
+            "halter",
+            "bell_sleeves",
+            "long_sleeves",
+            "off_shoulder",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_287.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_287.jpg",
+          "styles": [
+            "crew_neck",
+            "halter",
+            "turtleneck",
+            "v_neck",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_327.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_327.jpg",
+          "styles": [
+            "a_line",
+            "bodycon",
+            "tight_sleeves",
+            "square_neck",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_071.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_071.jpg",
+          "styles": [
+            "square_neck",
+            "a_line",
+            "long_sleeves",
+            "halter",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_339.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_339.jpg",
+          "styles": [
+            "bell_sleeves",
+            "oversized",
+            "a_line",
+            "short_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_043.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring pants women 30s_spring_pants_women_30s_043.jpg",
+          "styles": [
+            "crew_neck",
+            "square_neck",
+            "v_neck",
+            "a_line",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_067.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_067.jpg",
+          "styles": [
+            "puff_sleeves",
+            "turtleneck",
+            "long_sleeves",
+            "crew_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_279.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_279.jpg",
+          "styles": [
+            "puff_sleeves",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "oversized",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_164.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring pants women 30s_spring_pants_women_30s_164.jpg",
+          "styles": [
+            "puff_sleeves",
+            "short_sleeves",
+            "a_line",
+            "long_sleeves",
+            "three_quarter_sleeves"
+          ]
+        }
+      ]
+    }
+  ],
+  "rising_trends": [
+    {
+      "primary_color": "black",
+      "main_category": "pants_trousers",
+      "current_count": 123,
+      "current_share": 0.02651433498598836,
+      "previous_count": 108,
+      "previous_share": 0.017598175004073652,
+      "absolute_change": 0.00891615998191471,
+      "change_percentage_points": 0.89,
+      "sample_images": [
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_315.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_315.jpg",
+          "styles": [
+            "bodycon",
+            "tight_sleeves",
+            "slim_fit",
+            "a_line",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_047.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_047.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_032.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_032.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_043.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_043.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "straight",
+            "three_quarter_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_140.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_140.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "tight_sleeves",
+            "square_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_320.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_320.jpg",
+          "styles": [
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves",
+            "straight",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_160.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring pants women 30s_spring_pants_women_30s_160.jpg",
+          "styles": [
+            "slim_fit",
+            "regular_fit",
+            "tight_sleeves",
+            "a_line",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_033.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_033.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "slim_fit",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_201.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_201.jpg",
+          "styles": [
+            "straight",
+            "oversized",
+            "slim_fit",
+            "bodycon",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_324.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_324.jpg",
+          "styles": [
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit",
+            "bodycon",
+            "straight"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "black",
+      "main_category": "jeans",
+      "current_count": 253,
+      "current_share": 0.054537615865488255,
+      "previous_count": 284,
+      "previous_share": 0.0462766824181196,
+      "absolute_change": 0.008260933447368654,
+      "change_percentage_points": 0.83,
+      "sample_images": [
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_004.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_004.jpg",
+          "styles": [
+            "tight_sleeves",
+            "a_line",
+            "slim_fit",
+            "straight",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_376.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_376.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "slim_fit",
+            "straight",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_030.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_030.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "turtleneck",
+            "bell_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_203.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_203.jpg",
+          "styles": [
+            "slim_fit",
+            "regular_fit",
+            "tight_sleeves",
+            "bodycon",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_009.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_009.jpg",
+          "styles": [
+            "straight",
+            "regular_fit",
+            "slim_fit",
+            "a_line",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_126.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_126.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "a_line",
+            "slim_fit",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_253.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_253.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "tight_sleeves",
+            "regular_fit",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_148.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_148.jpg",
+          "styles": [
+            "straight",
+            "tight_sleeves",
+            "slim_fit",
+            "regular_fit",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_204.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_204.jpg",
+          "styles": [
+            "tight_sleeves",
+            "straight",
+            "slim_fit",
+            "regular_fit",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_250.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_250.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "a_line",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "grey",
+      "main_category": "jacket",
+      "current_count": 114,
+      "current_share": 0.024574261694330676,
+      "previous_count": 115,
+      "previous_share": 0.018738797458041388,
+      "absolute_change": 0.005835464236289289,
+      "change_percentage_points": 0.58,
+      "sample_images": [
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_085.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_085.jpg",
+          "styles": [
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "square_neck",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_324.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_324.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "regular_fit",
+            "long_sleeves",
+            "tight_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_439.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_439.jpg",
+          "styles": [
+            "oversized",
+            "long_sleeves",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_375.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_375.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "square_neck",
+            "bell_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_319.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_319.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "regular_fit",
+            "long_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_043.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_043.jpg",
+          "styles": [
+            "long_sleeves",
+            "bell_sleeves",
+            "tight_sleeves",
+            "crew_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_199.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_199.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "regular_fit",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_238.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_238.jpg",
+          "styles": [
+            "puff_sleeves",
+            "halter",
+            "square_neck",
+            "off_shoulder",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_047.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_047.jpg",
+          "styles": [
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "oversized",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_459.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_459.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "regular_fit",
+            "oversized",
+            "short_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "grey",
+      "main_category": "other_apparel",
+      "current_count": 118,
+      "current_share": 0.02543651649062298,
+      "previous_count": 124,
+      "previous_share": 0.020205312041714194,
+      "absolute_change": 0.005231204448908785,
+      "change_percentage_points": 0.52,
+      "sample_images": [
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_035.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_035.jpg",
+          "styles": [
+            "long_sleeves",
+            "bell_sleeves",
+            "v_neck",
+            "tight_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_088.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_088.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "halter",
+            "short_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_116.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_116.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "short_sleeves",
+            "oversized",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_006.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_006.jpg",
+          "styles": [
+            "oversized",
+            "slim_fit",
+            "regular_fit",
+            "tight_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_003.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_003.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "tight_sleeves",
+            "regular_fit",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_125.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_125.jpg",
+          "styles": [
+            "bell_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "puff_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_292.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_292.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_224.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_224.jpg",
+          "styles": [
+            "straight",
+            "crew_neck",
+            "three_quarter_sleeves",
+            "oversized",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_159.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_pinterest_159.jpg",
+          "styles": [
+            "long_sleeves",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_155.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_155.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "tight_sleeves",
+            "a_line"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "metallic",
+      "main_category": "cardigan",
+      "current_count": 111,
+      "current_share": 0.023927570597111446,
+      "previous_count": 118,
+      "previous_share": 0.01922763565259899,
+      "absolute_change": 0.004699934944512457,
+      "change_percentage_points": 0.47,
+      "sample_images": [
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_002.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_002.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "crew_neck",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_pinterest_113.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_pinterest_113.jpg",
+          "styles": [
+            "v_neck",
+            "square_neck",
+            "bell_sleeves",
+            "straight",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_018.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_018.jpg",
+          "styles": [
+            "puff_sleeves",
+            "square_neck",
+            "oversized",
+            "bell_sleeves",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_125.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_125.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_270.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_270.jpg",
+          "styles": [
+            "square_neck",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "oversized",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_014.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_014.jpg",
+          "styles": [
+            "puff_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "three_quarter_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_027.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_027.jpg",
+          "styles": [
+            "long_sleeves",
+            "square_neck",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_200.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_200.jpg",
+          "styles": [
+            "square_neck",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_113.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_113.jpg",
+          "styles": [
+            "bell_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_284.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_284.jpg",
+          "styles": [
+            "long_sleeves",
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "square_neck"
+          ]
+        }
+      ]
+    }
+  ],
+  "falling_trends": [
+    {
+      "primary_color": "grey",
+      "main_category": "coat",
+      "current_count": 30,
+      "current_share": 0.006466910972192283,
+      "previous_count": 93,
+      "previous_share": 0.015153984031285645,
+      "absolute_change": -0.008687073059093362,
+      "change_percentage_points": -0.87,
+      "sample_images": [
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_093.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_093.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "a_line",
+            "square_neck",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_102.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_102.jpg",
+          "styles": [
+            "square_neck",
+            "turtleneck",
+            "oversized",
+            "puff_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_375.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_375.jpg",
+          "styles": [
+            "a_line",
+            "long_sleeves",
+            "straight",
+            "three_quarter_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_277.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_277.jpg",
+          "styles": [
+            "turtleneck",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_006.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_006.jpg",
+          "styles": [
+            "oversized",
+            "a_line",
+            "three_quarter_sleeves",
+            "straight",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_154.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_154.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "oversized",
+            "regular_fit",
+            "tight_sleeves",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_311.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_311.jpg",
+          "styles": [
+            "a_line",
+            "oversized",
+            "bodycon",
+            "square_neck",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_251.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_251.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "regular_fit",
+            "long_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_223.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_223.jpg",
+          "styles": [
+            "oversized",
+            "a_line",
+            "square_neck",
+            "straight",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_094.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_094.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "straight",
+            "oversized",
+            "square_neck",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "beige",
+      "main_category": "coat",
+      "current_count": 26,
+      "current_share": 0.005604656175899978,
+      "previous_count": 77,
+      "previous_share": 0.012546846993645104,
+      "absolute_change": -0.006942190817745126,
+      "change_percentage_points": -0.69,
+      "sample_images": [
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_025.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_025.jpg",
+          "styles": [
+            "oversized",
+            "bell_sleeves",
+            "tight_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_398.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_398.jpg",
+          "styles": [
+            "tight_sleeves",
+            "oversized",
+            "long_sleeves",
+            "bell_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_106.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_106.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "square_neck",
+            "straight",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_116.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_116.jpg",
+          "styles": [
+            "a_line",
+            "three_quarter_sleeves",
+            "regular_fit",
+            "straight",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_195.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_195.jpg",
+          "styles": [
+            "a_line",
+            "bell_sleeves",
+            "turtleneck",
+            "oversized",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_056.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring pants women 30s_spring_pants_women_30s_056.jpg",
+          "styles": [
+            "oversized",
+            "straight",
+            "long_sleeves",
+            "bell_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_009.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_009.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "square_neck",
+            "oversized",
+            "tight_sleeves",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_112.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_112.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "regular_fit",
+            "tight_sleeves",
+            "oversized",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_271.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_271.jpg",
+          "styles": [
+            "oversized",
+            "tight_sleeves",
+            "bell_sleeves",
+            "long_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_464.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_464.jpg",
+          "styles": [
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "turtleneck",
+            "square_neck"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "brown",
+      "main_category": "coat",
+      "current_count": 20,
+      "current_share": 0.004311273981461522,
+      "previous_count": 67,
+      "previous_share": 0.010917386345119766,
+      "absolute_change": -0.006606112363658243,
+      "change_percentage_points": -0.66,
+      "sample_images": [
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_294.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_294.jpg",
+          "styles": [
+            "oversized",
+            "turtleneck",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "puff_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_234.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_234.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "turtleneck",
+            "regular_fit",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_044.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_044.jpg",
+          "styles": [
+            "a_line",
+            "oversized",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_086.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring coats women 30s_spring_coats_women_30s_086.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "square_neck",
+            "a_line",
+            "tight_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_127.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_pinterest_127.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "straight",
+            "square_neck",
+            "long_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_219.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_219.jpg",
+          "styles": [
+            "oversized",
+            "long_sleeves",
+            "turtleneck",
+            "bell_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_097.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_097.jpg",
+          "styles": [
+            "bell_sleeves",
+            "square_neck",
+            "oversized",
+            "puff_sleeves",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_382.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_382.jpg",
+          "styles": [
+            "turtleneck",
+            "bell_sleeves",
+            "oversized",
+            "a_line",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_227.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring coats women 30s_spring_coats_women_30s_227.jpg",
+          "styles": [
+            "oversized",
+            "a_line",
+            "straight",
+            "regular_fit",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_170.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring coats women 30s_spring_coats_women_30s_170.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "square_neck",
+            "a_line",
+            "regular_fit"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "black",
+      "main_category": "coat",
+      "current_count": 39,
+      "current_share": 0.008406984263849967,
+      "previous_count": 90,
+      "previous_share": 0.014665145836728044,
+      "absolute_change": -0.0062581615728780765,
+      "change_percentage_points": -0.63,
+      "sample_images": [
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_pinterest_222.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/office outfits women 30s_office_outfits_women_30s_pinterest_222.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "oversized",
+            "long_sleeves",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_142.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring coats women 30s_spring_coats_women_30s_142.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "three_quarter_sleeves",
+            "oversized",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_187.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_187.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "oversized",
+            "a_line",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_073.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_073.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "oversized",
+            "a_line",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_018.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_018.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "slim_fit",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_021.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_021.jpg",
+          "styles": [
+            "oversized",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "turtleneck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "trousers outfits women 30s_trousers_outfits_women_30s_pinterest_226.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/trousers outfits women 30s_trousers_outfits_women_30s_pinterest_226.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "long_sleeves",
+            "oversized",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_009.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_009.jpg",
+          "styles": [
+            "a_line",
+            "turtleneck",
+            "bodycon",
+            "sleeveless",
+            "straight"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_322.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_322.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "turtleneck",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_360.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_360.jpg",
+          "styles": [
+            "a_line",
+            "three_quarter_sleeves",
+            "tight_sleeves",
+            "turtleneck",
+            "puff_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "metallic",
+      "main_category": "coat",
+      "current_count": 21,
+      "current_share": 0.004526837680534598,
+      "previous_count": 58,
+      "previous_share": 0.00945087176144696,
+      "absolute_change": -0.004924034080912363,
+      "change_percentage_points": -0.49,
+      "sample_images": [
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_150.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_150.jpg",
+          "styles": [
+            "bell_sleeves",
+            "oversized",
+            "long_sleeves",
+            "square_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_054.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_054.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "turtleneck",
+            "straight",
+            "slim_fit"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_072.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_072.jpg",
+          "styles": [
+            "oversized",
+            "puff_sleeves",
+            "tight_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_171.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring pants women 30s_spring_pants_women_30s_171.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "oversized",
+            "puff_sleeves",
+            "square_neck",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_163.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_163.jpg",
+          "styles": [
+            "oversized",
+            "three_quarter_sleeves",
+            "a_line",
+            "square_neck",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "travel outfits women 30s_travel_outfits_women_30s_pinterest_034.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/travel outfits women 30s_travel_outfits_women_30s_pinterest_034.jpg",
+          "styles": [
+            "turtleneck",
+            "oversized",
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_013.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_013.jpg",
+          "styles": [
+            "oversized",
+            "regular_fit",
+            "tight_sleeves",
+            "long_sleeves",
+            "turtleneck"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_068.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_068.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "long_sleeves",
+            "tight_sleeves",
+            "oversized",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring jackets women 30s_spring_jackets_women_30s_pinterest_408.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring jackets women 30s_spring_jackets_women_30s_pinterest_408.jpg",
+          "styles": [
+            "three_quarter_sleeves",
+            "slim_fit",
+            "turtleneck",
+            "long_sleeves",
+            "regular_fit"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_013.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring coats women 30s_spring_coats_women_30s_013.jpg",
+          "styles": [
+            "oversized",
+            "a_line",
+            "bell_sleeves",
+            "straight",
+            "three_quarter_sleeves"
+          ]
+        }
+      ]
+    }
+  ],
+  "emerging_trends": [
+    {
+      "primary_color": "pink",
+      "main_category": "sleeper",
+      "current_count": 5,
+      "current_share": 0.0010778184953653806,
+      "previous_count": 0,
+      "previous_share": 0,
+      "absolute_change": 0.0010778184953653806,
+      "change_percentage_points": 0.11,
+      "sample_images": [
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_332.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_332.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "puff_sleeves",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_074.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_074.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "puff_sleeves",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_043.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_043.jpg",
+          "styles": [
+            "tight_sleeves",
+            "puff_sleeves",
+            "bodycon",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_015.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_015.jpg",
+          "styles": [
+            "tight_sleeves",
+            "puff_sleeves",
+            "bodycon",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_031.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_031.jpg",
+          "styles": [
+            "tight_sleeves",
+            "bodycon",
+            "puff_sleeves",
+            "long_sleeves",
+            "bell_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "metallic",
+      "main_category": "sweatshirt",
+      "current_count": 4,
+      "current_share": 0.0008622547962923044,
+      "previous_count": 0,
+      "previous_share": 0,
+      "absolute_change": 0.0008622547962923044,
+      "change_percentage_points": 0.09,
+      "sample_images": [
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_155.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_155.jpg",
+          "styles": [
+            "long_sleeves",
+            "turtleneck",
+            "bell_sleeves",
+            "crew_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_330.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_330.jpg",
+          "styles": [
+            "crew_neck",
+            "long_sleeves",
+            "square_neck",
+            "puff_sleeves",
+            "tight_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_263.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_263.jpg",
+          "styles": [
+            "long_sleeves",
+            "turtleneck",
+            "bell_sleeves",
+            "crew_neck",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_pinterest_249.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring sweaters women 30s_spring_sweaters_women_30s_pinterest_249.jpg",
+          "styles": [
+            "long_sleeves",
+            "bell_sleeves",
+            "crew_neck",
+            "three_quarter_sleeves",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "beige",
+      "main_category": "skirt_maxi",
+      "current_count": 4,
+      "current_share": 0.0008622547962923044,
+      "previous_count": 0,
+      "previous_share": 0,
+      "absolute_change": 0.0008622547962923044,
+      "change_percentage_points": 0.09,
+      "sample_images": [
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_014.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/blazer outfits women 30s_blazer_outfits_women_30s_014.jpg",
+          "styles": [
+            "bell_sleeves",
+            "a_line",
+            "off_shoulder",
+            "oversized",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_038.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/work outfits women 30s_work_outfits_women_30s_038.jpg",
+          "styles": [
+            "bell_sleeves",
+            "a_line",
+            "off_shoulder",
+            "oversized",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_pinterest_137.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring outfits women 30s_spring_outfits_women_30s_pinterest_137.jpg",
+          "styles": [
+            "a_line",
+            "oversized",
+            "halter",
+            "bell_sleeves",
+            "sleeveless"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_228.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_228.jpg",
+          "styles": [
+            "bell_sleeves",
+            "a_line",
+            "off_shoulder",
+            "oversized",
+            "three_quarter_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "coral",
+      "main_category": "skirt_maxi",
+      "current_count": 3,
+      "current_share": 0.0006466910972192282,
+      "previous_count": 0,
+      "previous_share": 0,
+      "absolute_change": 0.0006466910972192282,
+      "change_percentage_points": 0.06,
+      "sample_images": [
+        {
+          "image_id": "weekend outfits women 30s_weekend_outfits_women_30s_021.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/weekend outfits women 30s_weekend_outfits_women_30s_021.jpg",
+          "styles": [
+            "a_line",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "cardigan outfits women 30s_cardigan_outfits_women_30s_182.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/cardigan outfits women 30s_cardigan_outfits_women_30s_182.jpg",
+          "styles": [
+            "a_line",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_237.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/jeans outfits women 30s_jeans_outfits_women_30s_237.jpg",
+          "styles": [
+            "a_line",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "off_shoulder"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "red",
+      "main_category": "bodysuit",
+      "current_count": 3,
+      "current_share": 0.0006466910972192282,
+      "previous_count": 0,
+      "previous_share": 0,
+      "absolute_change": 0.0006466910972192282,
+      "change_percentage_points": 0.06,
+      "sample_images": [
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_107.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_107.jpg",
+          "styles": [
+            "sleeveless",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_302.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring knits women 30s_spring_knits_women_30s_302.jpg",
+          "styles": [
+            "square_neck",
+            "tight_sleeves",
+            "long_sleeves",
+            "three_quarter_sleeves",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "spring fashion women 30s_spring_fashion_women_30s_014.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2025-02/spring fashion women 30s_spring_fashion_women_30s_014.jpg",
+          "styles": [
+            "sleeveless",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck",
+            "square_neck"
+          ]
+        }
+      ]
+    }
+  ],
+  "disappearing_trends": [
+    {
+      "primary_color": "metallic",
+      "main_category": "skirt_midi",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 7,
+      "previous_share": 0.0011406224539677367,
+      "absolute_change": -0.0011406224539677367,
+      "change_percentage_points": -0.11,
+      "sample_images": [
+        {
+          "image_id": "spring dresses women 30s_spring_dresses_women_30s_pinterest_073.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring dresses women 30s_spring_dresses_women_30s_pinterest_073.jpg",
+          "styles": [
+            "a_line",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "off_shoulder",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "weekend outfits women 30s_weekend_outfits_women_30s_pinterest_005.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/weekend outfits women 30s_weekend_outfits_women_30s_pinterest_005.jpg",
+          "styles": [
+            "a_line",
+            "bell_sleeves",
+            "off_shoulder",
+            "three_quarter_sleeves",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring knits women 30s_spring_knits_women_30s_026.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring knits women 30s_spring_knits_women_30s_026.jpg",
+          "styles": [
+            "a_line",
+            "straight",
+            "bell_sleeves",
+            "halter",
+            "three_quarter_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_016.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring outfits women 30s_spring_outfits_women_30s_016.jpg",
+          "styles": [
+            "a_line",
+            "long_sleeves",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_254.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring coats women 30s_spring_coats_women_30s_254.jpg",
+          "styles": [
+            "a_line",
+            "halter",
+            "bell_sleeves",
+            "sleeveless",
+            "off_shoulder"
+          ]
+        },
+        {
+          "image_id": "spring coats women 30s_spring_coats_women_30s_085.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring coats women 30s_spring_coats_women_30s_085.jpg",
+          "styles": [
+            "a_line",
+            "off_shoulder",
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_199.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/office outfits women 30s_office_outfits_women_30s_199.jpg",
+          "styles": [
+            "a_line",
+            "long_sleeves",
+            "short_sleeves",
+            "three_quarter_sleeves",
+            "crew_neck"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "pink",
+      "main_category": "pants_trousers",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 5,
+      "previous_share": 0.0008147303242626691,
+      "absolute_change": -0.0008147303242626691,
+      "change_percentage_points": -0.08,
+      "sample_images": [
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_pinterest_004.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring pants women 30s_spring_pants_women_30s_pinterest_004.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "a_line",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring fashion women 30s_spring_fashion_women_30s_pinterest_282.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring fashion women 30s_spring_fashion_women_30s_pinterest_282.jpg",
+          "styles": [
+            "a_line",
+            "regular_fit",
+            "v_neck",
+            "oversized",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_pinterest_029.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring pants women 30s_spring_pants_women_30s_pinterest_029.jpg",
+          "styles": [
+            "straight",
+            "a_line",
+            "regular_fit",
+            "bell_sleeves",
+            "oversized"
+          ]
+        },
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_182.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/work outfits women 30s_work_outfits_women_30s_182.jpg",
+          "styles": [
+            "tight_sleeves",
+            "long_sleeves",
+            "regular_fit",
+            "slim_fit",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "spring pants women 30s_spring_pants_women_30s_pinterest_038.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring pants women 30s_spring_pants_women_30s_pinterest_038.jpg",
+          "styles": [
+            "regular_fit",
+            "straight",
+            "slim_fit",
+            "a_line",
+            "square_neck"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "beige",
+      "main_category": "tank_top",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 5,
+      "previous_share": 0.0008147303242626691,
+      "absolute_change": -0.0008147303242626691,
+      "change_percentage_points": -0.08,
+      "sample_images": [
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_213.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/office outfits women 30s_office_outfits_women_30s_213.jpg",
+          "styles": [
+            "sleeveless",
+            "a_line",
+            "square_neck",
+            "halter",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "jeans outfits women 30s_jeans_outfits_women_30s_094.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/jeans outfits women 30s_jeans_outfits_women_30s_094.jpg",
+          "styles": [
+            "sleeveless",
+            "oversized",
+            "a_line",
+            "halter",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "blazer outfits women 30s_blazer_outfits_women_30s_pinterest_208.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/blazer outfits women 30s_blazer_outfits_women_30s_pinterest_208.jpg",
+          "styles": [
+            "bell_sleeves",
+            "three_quarter_sleeves",
+            "square_neck",
+            "halter",
+            "v_neck"
+          ]
+        },
+        {
+          "image_id": "office outfits women 30s_office_outfits_women_30s_073.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/office outfits women 30s_office_outfits_women_30s_073.jpg",
+          "styles": [
+            "sleeveless",
+            "a_line",
+            "square_neck",
+            "halter",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring sweaters women 30s_spring_sweaters_women_30s_031.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring sweaters women 30s_spring_sweaters_women_30s_031.jpg",
+          "styles": [
+            "puff_sleeves",
+            "square_neck",
+            "bell_sleeves",
+            "off_shoulder",
+            "three_quarter_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "brown",
+      "main_category": "dress_mini",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 4,
+      "previous_share": 0.0006517842594101353,
+      "absolute_change": -0.0006517842594101353,
+      "change_percentage_points": -0.07,
+      "sample_images": [
+        {
+          "image_id": "casual spring outfits women 30s_casual_spring_outfits_women_30s_051.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/casual spring outfits women 30s_casual_spring_outfits_women_30s_051.jpg",
+          "styles": [
+            "square_neck",
+            "sleeveless",
+            "a_line",
+            "bodycon",
+            "halter"
+          ]
+        },
+        {
+          "image_id": "spring dresses women 30s_spring_dresses_women_30s_pinterest_242.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring dresses women 30s_spring_dresses_women_30s_pinterest_242.jpg",
+          "styles": [
+            "bell_sleeves",
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "oversized",
+            "square_neck"
+          ]
+        },
+        {
+          "image_id": "spring dresses women 30s_spring_dresses_women_30s_pinterest_212.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring dresses women 30s_spring_dresses_women_30s_pinterest_212.jpg",
+          "styles": [
+            "puff_sleeves",
+            "three_quarter_sleeves",
+            "bell_sleeves",
+            "square_neck",
+            "a_line"
+          ]
+        },
+        {
+          "image_id": "spring dresses women 30s_spring_dresses_women_30s_pinterest_022.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring dresses women 30s_spring_dresses_women_30s_pinterest_022.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "short_sleeves",
+            "a_line",
+            "tight_sleeves"
+          ]
+        }
+      ]
+    },
+    {
+      "primary_color": "blue_green",
+      "main_category": "dress_midi",
+      "current_count": 0,
+      "current_share": 0,
+      "previous_count": 4,
+      "previous_share": 0.0006517842594101353,
+      "absolute_change": -0.0006517842594101353,
+      "change_percentage_points": -0.07,
+      "sample_images": [
+        {
+          "image_id": "work outfits women 30s_work_outfits_women_30s_103.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/work outfits women 30s_work_outfits_women_30s_103.jpg",
+          "styles": [
+            "a_line",
+            "square_neck",
+            "v_neck",
+            "short_sleeves",
+            "bodycon"
+          ]
+        },
+        {
+          "image_id": "spring dresses women 30s_spring_dresses_women_30s_pinterest_239.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring dresses women 30s_spring_dresses_women_30s_pinterest_239.jpg",
+          "styles": [
+            "square_neck",
+            "a_line",
+            "puff_sleeves",
+            "bell_sleeves",
+            "v_neck"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_243.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring outfits women 30s_spring_outfits_women_30s_243.jpg",
+          "styles": [
+            "square_neck",
+            "puff_sleeves",
+            "a_line",
+            "bodycon",
+            "short_sleeves"
+          ]
+        },
+        {
+          "image_id": "spring outfits women 30s_spring_outfits_women_30s_137.jpg",
+          "path": "/home/featurize/work/Trendscope/../../data/image_clean/2024-02/spring outfits women 30s_spring_outfits_women_30s_137.jpg",
+          "styles": [
+            "square_neck",
+            "bodycon",
+            "a_line",
+            "straight",
+            "sleeveless"
+          ]
+        }
+      ]
+    }
+  ],
+  "generated_at": "2025-12-25T02:53:33.038071"
+}
